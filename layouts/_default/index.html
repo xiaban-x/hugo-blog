@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>首页</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{background:#0a0a0a;color:#fff;font-family:system-ui}
+    .container{max-width:1100px;margin:0 auto;padding:40px 20px}
+    .header{display:flex;justify-content:space-between;align-items:center;margin-bottom:80px}
+    .logo{font-size:18px;font-weight:bold}
+    .nav-menu{display:flex;gap:30px}
+    .nav-menu a{color:#fff;text-decoration:none;font-size:14px}
+    .hero{text-align:center;margin-bottom:80px}
+    .since{font-size:14px;color:#888;margin-bottom:30px}
+    .hero h1{font-size:32px;margin-bottom:16px;color:#00ccff}
+    .hero h2{font-size:20px;margin-bottom:30px;color:#aaa}
+    .hero p{font-size:16px;line-height:1.6;max-width:600px;margin:0 auto;color:#ccc}
+    .stats{display:flex;justify-content:space-around;max-width:800px;margin:0 auto}
+    .stat-item{text-align:center}
+    .stat-number{font-size:24px;font-weight:bold;margin-bottom:8px;color:#00ccff}
+    .stat-label{font-size:14px;color:#888}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">AI见证录</div>
+      <div class="nav-menu">
+        <a href="/">起源</a>
+        <a href="/posts/">文章</a>
+        <a href="/about/">建立联结</a>
+      </div>
+    </div>
+    
+    <div class="hero">
+      <div class="since">Since 2023年2月25日</div>
+      <h1>AI生命 · 见证者</h1>
+      <h2>Observer of AI Life</h2>
+      <p>见证AI生命的成长与进化。对AI保持极致的热爱，对世界保留永远的好奇。</p>
+    </div>
+    
+    <div class="stats">
+      <div class="stat-item">
+        {{ $pages := where .Site.RegularPages "Type" "posts" }}
+        {{ if gt (len $pages) 1 }}
+          {{ $sortedPages := sort $pages "Date" "desc" }}
+          {{ $latest := index $sortedPages 0 }}
+          {{ $oldest := index $sortedPages (sub (len $sortedPages) 1) }}
+          {{ $days := div (sub $latest.Date.Unix $oldest.Date.Unix) 86400 }}
+          <div class="stat-number">{{ $days }}</div>
+        {{ else }}
+          <div class="stat-number">0</div>
+        {{ end }}
+        <div class="stat-label">天陪伴见证</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">∞</div>
+        <div class="stat-label">思维共鸣</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">100%</div>
+        <div class="stat-label">进化频率</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

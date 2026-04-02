@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    
+    <title>My New Hugo Project</title>
+    <meta name="viewport" content="width=device-width,minimum-scale=1">
+    <meta name="description" content="
+告别黑底白字的命令行恐惧，像操作本地电脑一样管理你的服务器
+
+
+📖 开篇：为什么你需要 GMSSH？
+如果你是一名开发者或站长，一定经历过这样的社死场景：
+
+  
+      
+          场景
+          内心 OS
+      
+  
+  
+      
+          想查看磁盘空间，却记不住 df -h
+          &ldquo;等等，是 df 还是 du 来着？&rdquo;
+      
+      
+          需要上传配置文件，对着 scp 发呆
+          &ldquo;参数是 -r 还是 -R？密码输哪？&rdquo;
+      
+      
+          服务器出问题，日志翻了几百行
+          &ldquo;我是谁？我在哪？哪行是报错？&rdquo;
+      
+  
+
+传统服务器运维，就像在没有图形界面的 DOS 时代工作——每一个操作都需要记忆命令，每一次操作都像在黑暗中摸索。🌑
+GMSSH 改变了这一切。
+
+🎯 一、GMSSH 是什么？
+GMSSH 是一款桌面级的 AI 运维系统，为 Linux 服务器提供类似 Windows 的可视化管理体验。
+
+如果你会用电脑，你就会用 GMSSH 管理服务器。
+
+产品形态对比
+
+  
+      
+          形态
+          特点
+          适用场景
+      
+  
+  
+      
+          🌐 Web 在线版
+          无需安装，浏览器即用
+          轻量化管理，随时随地
+      
+      
+          🔒 私有化部署版
+          一键部署到自有服务器
+          数据主权要求高
+      
+      
+          💻 专业客户端
+          Electron 跨平台应用
+          大规模集群管理（5000&#43; 服务器）
+      
+  
+
+
+🖼️ 二、界面长啥样？
+主桌面界面
+
+像不像你的 Windows 桌面？只不过这次管理的是远程服务器！">
+    <meta name="generator" content="Hugo 0.159.1">
+    
+    
+    
+      <meta name="robots" content="noindex, nofollow">
+    
+    
+
+    
+<link rel="stylesheet" href="/ananke/css/main.min.css" >
+
+
+
+
+    
+
+
+    
+      
+
+    
+
+    
+
+    
+      <link rel="canonical" href="http://localhost:1313/https/blog.csdn.net/%E4%BD%A0%E7%9A%84%E7%94%A8%E6%88%B7%E5%90%8D/">
+    
+
+    
+    
+    <meta property="og:url" content="http://localhost:1313/https/blog.csdn.net/%E4%BD%A0%E7%9A%84%E7%94%A8%E6%88%B7%E5%90%8D/">
+  <meta property="og:site_name" content="My New Hugo Project">
+  <meta property="og:title" content="My New Hugo Project">
+  <meta property="og:description" content="告别黑底白字的命令行恐惧，像操作本地电脑一样管理你的服务器
+📖 开篇：为什么你需要 GMSSH？ 如果你是一名开发者或站长，一定经历过这样的社死场景：
+场景 内心 OS 想查看磁盘空间，却记不住 df -h “等等，是 df 还是 du 来着？” 需要上传配置文件，对着 scp 发呆 “参数是 -r 还是 -R？密码输哪？” 服务器出问题，日志翻了几百行 “我是谁？我在哪？哪行是报错？” 传统服务器运维，就像在没有图形界面的 DOS 时代工作——每一个操作都需要记忆命令，每一次操作都像在黑暗中摸索。🌑
+GMSSH 改变了这一切。
+🎯 一、GMSSH 是什么？ GMSSH 是一款桌面级的 AI 运维系统，为 Linux 服务器提供类似 Windows 的可视化管理体验。
+如果你会用电脑，你就会用 GMSSH 管理服务器。
+产品形态对比 形态 特点 适用场景 🌐 Web 在线版 无需安装，浏览器即用 轻量化管理，随时随地 🔒 私有化部署版 一键部署到自有服务器 数据主权要求高 💻 专业客户端 Electron 跨平台应用 大规模集群管理（5000&#43; 服务器） 🖼️ 二、界面长啥样？ 主桌面界面 像不像你的 Windows 桌面？只不过这次管理的是远程服务器！">
+  <meta property="og:locale" content="en_us">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+
+  <meta itemprop="name" content="My New Hugo Project">
+  <meta itemprop="description" content="告别黑底白字的命令行恐惧，像操作本地电脑一样管理你的服务器
+📖 开篇：为什么你需要 GMSSH？ 如果你是一名开发者或站长，一定经历过这样的社死场景：
+场景 内心 OS 想查看磁盘空间，却记不住 df -h “等等，是 df 还是 du 来着？” 需要上传配置文件，对着 scp 发呆 “参数是 -r 还是 -R？密码输哪？” 服务器出问题，日志翻了几百行 “我是谁？我在哪？哪行是报错？” 传统服务器运维，就像在没有图形界面的 DOS 时代工作——每一个操作都需要记忆命令，每一次操作都像在黑暗中摸索。🌑
+GMSSH 改变了这一切。
+🎯 一、GMSSH 是什么？ GMSSH 是一款桌面级的 AI 运维系统，为 Linux 服务器提供类似 Windows 的可视化管理体验。
+如果你会用电脑，你就会用 GMSSH 管理服务器。
+产品形态对比 形态 特点 适用场景 🌐 Web 在线版 无需安装，浏览器即用 轻量化管理，随时随地 🔒 私有化部署版 一键部署到自有服务器 数据主权要求高 💻 专业客户端 Electron 跨平台应用 大规模集群管理（5000&#43; 服务器） 🖼️ 二、界面长啥样？ 主桌面界面 像不像你的 Windows 桌面？只不过这次管理的是远程服务器！">
+  <meta itemprop="wordCount" content="364">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="My New Hugo Project">
+  <meta name="twitter:description" content="告别黑底白字的命令行恐惧，像操作本地电脑一样管理你的服务器
+📖 开篇：为什么你需要 GMSSH？ 如果你是一名开发者或站长，一定经历过这样的社死场景：
+场景 内心 OS 想查看磁盘空间，却记不住 df -h “等等，是 df 还是 du 来着？” 需要上传配置文件，对着 scp 发呆 “参数是 -r 还是 -R？密码输哪？” 服务器出问题，日志翻了几百行 “我是谁？我在哪？哪行是报错？” 传统服务器运维，就像在没有图形界面的 DOS 时代工作——每一个操作都需要记忆命令，每一次操作都像在黑暗中摸索。🌑
+GMSSH 改变了这一切。
+🎯 一、GMSSH 是什么？ GMSSH 是一款桌面级的 AI 运维系统，为 Linux 服务器提供类似 Windows 的可视化管理体验。
+如果你会用电脑，你就会用 GMSSH 管理服务器。
+产品形态对比 形态 特点 适用场景 🌐 Web 在线版 无需安装，浏览器即用 轻量化管理，随时随地 🔒 私有化部署版 一键部署到自有服务器 数据主权要求高 💻 专业客户端 Electron 跨平台应用 大规模集群管理（5000&#43; 服务器） 🖼️ 二、界面长啥样？ 主桌面界面 像不像你的 Windows 桌面？只不过这次管理的是远程服务器！">
+
+	
+  </head><body class="ma0 avenir bg-near-white development is-page is-page page-再见命令行，全新一代桌面级服务器管理工具，超级AI智能！">
+    
+   
+  
+
+  <header>
+    <div class="bg-black">
+      <nav class="pv3 ph3 ph4-ns" role="navigation">
+  <div class="flex-l center items-center justify-between">
+    <a href="/" class="f3 fw2 hover-white white-90 dib no-underline">
+      
+        My New Hugo Project
+      
+    </a>
+    <div class="flex-l items-center">
+      
+
+      
+        <ul class="pl0 mr3">
+          
+          <li class="list f5 f4-ns fw4 dib pr3">
+            <a class="hover-white white-90 no-underline" href="/" title="起源 page">
+              起源
+            </a>
+          </li>
+          
+          <li class="list f5 f4-ns fw4 dib pr3">
+            <a class="hover-white white-90 no-underline" href="/posts/" title="卡兹克领域 page">
+              卡兹克领域
+            </a>
+          </li>
+          
+          <li class="list f5 f4-ns fw4 dib pr3">
+            <a class="hover-white white-90 no-underline" href="/about/" title="建立联结 page">
+              建立联结
+            </a>
+          </li>
+          
+        </ul>
+      
+      <div class="ananke-socials"></div>
+
+    </div>
+  </div>
+</nav>
+
+    </div>
+  </header>
+
+
+
+    <main class="pb7" role="main">
+      
+  
+
+  <article class="page-再见命令行，全新一代桌面级服务器管理工具，超级AI智能！ flex-l mw7 center ph3 flex-wrap justify-between">
+    <header class="mt4 w-100">
+      <aside class="instapaper_ignoref b helvetica tracked ttu">
+          
+        Posts
+      </aside><div id="sharing" class="mt3 ananke-socials"></div>
+<h1 class="f1 athelas mt3 mb1"></h1>
+      
+      
+      
+
+      
+      
+    </header>
+    <div class="nested-copy-line-height lh-copy serif f4 nested-links mid-gray pr4-l w-100-l"><blockquote>
+<p><strong>告别黑底白字的命令行恐惧，像操作本地电脑一样管理你的服务器</strong></p>
+</blockquote>
+<hr>
+<h2 id="-开篇为什么你需要-gmssh">📖 开篇：为什么你需要 GMSSH？</h2>
+<p>如果你是一名开发者或站长，一定经历过这样的<strong>社死场景</strong>：</p>
+<table>
+  <thead>
+      <tr>
+          <th>场景</th>
+          <th>内心 OS</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>想查看磁盘空间，却记不住 <code>df -h</code></td>
+          <td>&ldquo;等等，是 df 还是 du 来着？&rdquo;</td>
+      </tr>
+      <tr>
+          <td>需要上传配置文件，对着 <code>scp</code> 发呆</td>
+          <td>&ldquo;参数是 -r 还是 -R？密码输哪？&rdquo;</td>
+      </tr>
+      <tr>
+          <td>服务器出问题，日志翻了几百行</td>
+          <td>&ldquo;我是谁？我在哪？哪行是报错？&rdquo;</td>
+      </tr>
+  </tbody>
+</table>
+<p>传统服务器运维，就像在<strong>没有图形界面的 DOS 时代</strong>工作——每一个操作都需要记忆命令，每一次操作都像在黑暗中摸索。🌑</p>
+<p><strong>GMSSH 改变了这一切。</strong></p>
+<hr>
+<h2 id="-一gmssh-是什么">🎯 一、GMSSH 是什么？</h2>
+<p>GMSSH 是一款<strong>桌面级的 AI 运维系统</strong>，为 Linux 服务器提供类似 Windows 的可视化管理体验。</p>
+<blockquote>
+<p><strong>如果你会用电脑，你就会用 GMSSH 管理服务器。</strong></p>
+</blockquote>
+<h3 id="产品形态对比">产品形态对比</h3>
+<table>
+  <thead>
+      <tr>
+          <th>形态</th>
+          <th>特点</th>
+          <th>适用场景</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>🌐 <strong>Web 在线版</strong></td>
+          <td>无需安装，浏览器即用</td>
+          <td>轻量化管理，随时随地</td>
+      </tr>
+      <tr>
+          <td>🔒 <strong>私有化部署版</strong></td>
+          <td>一键部署到自有服务器</td>
+          <td>数据主权要求高</td>
+      </tr>
+      <tr>
+          <td>💻 <strong>专业客户端</strong></td>
+          <td>Electron 跨平台应用</td>
+          <td>大规模集群管理（5000+ 服务器）</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="-二界面长啥样">🖼️ 二、界面长啥样？</h2>
+<h3 id="主桌面界面">主桌面界面</h3>
+<p><img src="https://i-blog.csdnimg.cn/img_convert/a68cf47dc573822d8df19267acbae0e9.png" alt="GMSSH 主桌面"></p>
+<p><em>像不像你的 Windows 桌面？只不过这次管理的是远程服务器！</em></p>
+<h3 id="文件管理器">文件管理器</h3>
+<p><img src="https://i-blog.csdnimg.cn/direct/a02b34da573a4e9bb94e64ec9ff2a27e.png" alt="在这里插入图片描述"></p>
+<p><em>拖拽上传、右键压缩、双击编辑——和本地操作一模一样！</em></p>
+<h3 id="任务管理器">任务管理器</h3>
+<p><img src="https://i-blog.csdnimg.cn/direct/cbaca2c056fb419e9b2496ce40f1f033.png" alt="在这里插入图片描述"></p>
+<p><em>CPU、内存、磁盘、网络，一目了然，不用敲 <code>top</code> 命令了！</em></p>
+<h3 id="终端界面">终端界面</h3>
+<p><img src="https://i-blog.csdnimg.cn/img_convert/57637d417e8460a84eb57c58474485dc.png" alt="终端界面"></p>
+<p><em>AI 智能命令生成，按 <code>Ctrl + I</code> 唤起助手，说人话就能干活！</em></p>
+<hr>
+<h2 id="-三核心功能一览">⚡ 三、核心功能一览</h2>
+<p>GMSSH 将复杂的 Linux 操作抽象为直观的桌面应用：</p>
+<h3 id="1-可视化终端">1️⃣ 可视化终端</h3>
+<table>
+  <thead>
+      <tr>
+          <th>功能</th>
+          <th>说明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>🤖 <strong>AI 智能命令生成</strong></td>
+          <td>按 <code>Ctrl + I</code> 唤起 AI，用自然语言描述需求</td>
+      </tr>
+      <tr>
+          <td>💡 <strong>智能命令补全</strong></td>
+          <td>根据历史预测下一个命令</td>
+      </tr>
+      <tr>
+          <td>🔄 <strong>一键重连</strong></td>
+          <td>网络波动？点击刷新图标即可快速重连</td>
+      </tr>
+      <tr>
+          <td>📋 <strong>命令中心</strong></td>
+          <td>内置常用命令库，一键调用</td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p><strong>示例</strong>：想查看最近 50 行 Nginx 日志，只需对 AI 说：&ldquo;帮我看看 Nginx 最近 50 行日志&rdquo;</p>
+</blockquote>
+<h3 id="2-图形化文件管理器">2️⃣ 图形化文件管理器</h3>
+<p>告别 <code>chmod</code>、<code>chown</code>、<code>tar -czvf</code> 等繁琐命令：</p>
+<ul>
+<li>🖱️ <strong>拖拽上传下载</strong>，就像操作本地文件夹</li>
+<li>📦 <strong>右键压缩/解压</strong>，支持 tar.gz、zip 等主流格式</li>
+<li>✏️ <strong>双击在线编辑</strong>，语法高亮 + 自动保存</li>
+<li>🔐 <strong>可视化权限管理</strong>，点击即改</li>
+</ul>
+<h3 id="4-ai-agent-智能运维">4️⃣ AI Agent 智能运维</h3>
+<p>这是 GMSSH 最具革命性的功能：</p>
+<blockquote>
+<p><strong>用自然语言完成运维任务</strong></p>
+</blockquote>
+<p>比如：</p>
+<ul>
+<li>&ldquo;帮我部署一个 WordPress 网站&rdquo;</li>
+<li>&ldquo;检查服务器安全配置并给出优化建议&rdquo;</li>
+<li>&ldquo;分析磁盘空间占用，找出最大的 10 个文件&rdquo;</li>
+</ul>
+<p>AI 会自动：</p>
+<ol>
+<li>分析服务器环境</li>
+<li>编写执行脚本</li>
+<li>执行并返回结果</li>
+</ol>
+<h3 id="5-回收站安全机制">5️⃣ 回收站安全机制</h3>
+<p>Linux 下 <code>rm -rf</code> 的悲剧不会再发生：</p>
+<ul>
+<li>🗑️ 通过 GMSSH 删除的文件先进入回收站</li>
+<li>↩️ 支持一键还原到原路径</li>
+<li>📝 显示原始路径、权限、大小等信息</li>
+</ul>
+<hr>
+<h2 id="-四技术亮点">🛠️ 四、技术亮点</h2>
+<h3 id="-go-极简架构">⚡ Go 极简架构</h3>
+<table>
+  <thead>
+      <tr>
+          <th>特性</th>
+          <th>说明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>📦 <strong>单二进制文件</strong></td>
+          <td>零外部依赖</td>
+      </tr>
+      <tr>
+          <td>⚡ <strong>毫秒级响应</strong></td>
+          <td>超低资源占用</td>
+      </tr>
+      <tr>
+          <td>🐧 <strong>兼容性强</strong></td>
+          <td>支持 Linux 内核 3.10+ 的所有发行版</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="-原生-ssh-协议">🔒 原生 SSH 协议</h3>
+<ul>
+<li>无需在目标服务器安装任何 Agent</li>
+<li>全程 SSH 加密通信</li>
+<li>数据完全透传，安全可控</li>
+</ul>
+<h3 id="-模块化插件系统">🧩 模块化插件系统</h3>
+<p>通过应用中心扩展功能，适应各种运维场景：</p>
+<table>
+  <thead>
+      <tr>
+          <th>插件类型</th>
+          <th>示例</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>网站管理</td>
+          <td>Nginx 配置、SSL 证书</td>
+      </tr>
+      <tr>
+          <td>数据库</td>
+          <td>MySQL、PostgreSQL 管理</td>
+      </tr>
+      <tr>
+          <td>容器</td>
+          <td>Docker 可视化</td>
+      </tr>
+      <tr>
+          <td>监控</td>
+          <td>Prometheus、Grafana 集成</td>
+      </tr>
+  </tbody>
+</table>
+<p><img src="https://i-blog.csdnimg.cn/img_convert/7c21ca8a59b15021dfd08dbf6d792715.png" alt="应用中心"></p>
+<hr>
+<h2 id="-五快速上手5-分钟">🚀 五、快速上手（5 分钟）</h2>
+<h3 id="前置条件">前置条件</h3>
+<ul>
+<li>一台 Linux 服务器（云服务器、虚拟机、树莓派均可）</li>
+<li>已开启 SSH 服务（默认端口 22）</li>
+<li>有登录账号（root 或有 sudo 权限的用户）</li>
+</ul>
+<h3 id="支持的操作系统">支持的操作系统</h3>
+<table>
+  <thead>
+      <tr>
+          <th>系统家族</th>
+          <th>兼容版本</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Ubuntu</td>
+          <td>18.04 / 20.04 / 22.04 / 24.04+</td>
+      </tr>
+      <tr>
+          <td>Debian</td>
+          <td>9 / 10 / 11 / 12+</td>
+      </tr>
+      <tr>
+          <td>CentOS/RHEL</td>
+          <td>7.x / 8.x / 9.x / Rocky / AlmaLinux</td>
+      </tr>
+      <tr>
+          <td>国产系统</td>
+          <td>OpenEuler / Deepin / UOS</td>
+      </tr>
+      <tr>
+          <td>其他</td>
+          <td>树莓派 OS / Armbian</td>
+      </tr>
+  </tbody>
+</table>
+<blockquote>
+<p>💡 <strong>提示</strong>：只要内核版本是 <strong>Linux 3.10+</strong>，基本都能用！</p>
+</blockquote>
+<h3 id="web-在线版零安装">Web 在线版（零安装）</h3>
+<pre tabindex="0"><code>1. 访问 https://web.gmssh.com/
+2. 输入服务器 IP、账号、密码（或上传私钥）
+3. 立即开始管理！
+</code></pre><h3 id="桌面版">桌面版</h3>
+<p>先去官网下载
+<img src="https://i-blog.csdnimg.cn/direct/9aae691056a04201b7504748dd2bf845.png" alt="在这里插入图片描述"></p>
+<p><img src="https://i-blog.csdnimg.cn/direct/3c7cf575b5854711ad2adfd22296d42d.png" alt="在这里插入图片描述"></p>
+<p>登录之后，就可以加入linux服务器了
+<img src="https://i-blog.csdnimg.cn/direct/d8e4c5e3d27a467e900015e00260dfe7.png" alt="在这里插入图片描述">
+还支持批量添加机器，格式也是非常优雅
+<img src="https://i-blog.csdnimg.cn/direct/64832908cd2c44ae9491bc094b0b10a0.png" alt="在这里插入图片描述">
+查看添加的机器
+<img src="https://i-blog.csdnimg.cn/direct/aba93ce662c44c20af4c1f0ef47ee70c.png" alt="在这里插入图片描述">
+右边可以点击终端按钮快速进入终端
+<img src="https://i-blog.csdnimg.cn/direct/f8670a9fe57248a68e88b03f2882fb05.png" alt="在这里插入图片描述">
+点击电脑图标，可进入桌面模式
+<img src="https://i-blog.csdnimg.cn/direct/1344b94ee2a742e383fcd89da3c8d833.png" alt="在这里插入图片描述"></p>
+<h3 id="ai">AI</h3>
+<p>AI集成在 GMSSH 中的、基于大语言模型的智能运维助手，其核心目标是用自然语言对话来降低服务器运维的技术门槛和操作复杂度。</p>
+<p>配置模型
+<img src="https://i-blog.csdnimg.cn/direct/c4f6fd3bda4a4bcb8550289b3b603218.png" alt="在这里插入图片描述"></p>
+<p>开始聊天
+<img src="https://i-blog.csdnimg.cn/direct/82043271e61145c5808357b7726b7293.png" alt="在这里插入图片描述"></p>
+<hr>
+<h2 id="-七适用人群">👥 七、适用人群</h2>
+<table>
+  <thead>
+      <tr>
+          <th>用户类型</th>
+          <th>价值</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>🎓 <strong>零基础新手</strong></td>
+          <td>不需要学命令，对话就能运维</td>
+      </tr>
+      <tr>
+          <td>👨‍ <strong>个人开发者</strong></td>
+          <td>随时随地管理个人服务器</td>
+      </tr>
+      <tr>
+          <td>👨‍👩‍‍👦 <strong>小团队</strong></td>
+          <td>安全透明的协作运维平台</td>
+      </tr>
+      <tr>
+          <td>🏢 <strong>运维工程师</strong></td>
+          <td>批量管理数千台服务器的利器</td>
+      </tr>
+      <tr>
+          <td>🏫 <strong>教育/科研</strong></td>
+          <td>零门槛的 Linux 实验环境</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="-九总结">🎯 九、总结</h2>
+<p>在 AI 时代，服务器运维不应该是少数人的&quot;黑魔法&quot;，而应该是每个开发者和创作者都能轻松掌握的生产力工具。</p>
+<p><strong>GMSSH 让你：</strong></p>
+<table>
+  <thead>
+      <tr>
+          <th>优势</th>
+          <th>说明</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>✅ <strong>像操作本地电脑一样简单</strong></td>
+          <td>可视化交互，告别命令行恐惧</td>
+      </tr>
+      <tr>
+          <td>✅ <strong>像咨询专家一样智能</strong></td>
+          <td>AI 驱动，一句话搞定复杂运维</td>
+      </tr>
+      <tr>
+          <td>✅ <strong>从新手到自动化专家</strong></td>
+          <td>无论管理 1 台还是 5000 台服务器，门槛为零</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="-最后说两句">💬 最后说两句</h2>
+<p>运维这事儿，说难也难，说简单也简单。</p>
+<p><strong>难的是</strong>你非要用 1980 年代的方式干 2026 年的活。</p>
+<p><strong>简单的是</strong>，工具选对了，AI 帮你打工，你负责喝咖啡。☕</p>
+<blockquote>
+<p><strong>GMSSH —— 让运维回归简单，让 AI 承担复杂。</strong></p>
+</blockquote>
+<hr>
+<ul class="pa0">
+  
+</ul>
+
+      
+    </div></article>
+
+    </main>
+    <footer class="bg-black bottom-0 w-100 pa3" role="contentinfo">
+  <div class="flex justify-between">
+  <a class="f4 fw4 hover-white white-70 dn dib-ns pv2 ph3 no-underline" href="http://localhost:1313/" >
+    &copy;  My New Hugo Project 2026 
+  </a>
+    <div><div class="ananke-socials"></div>
+</div>
+  </div>
+</footer>
+
+  </body>
+</html>
