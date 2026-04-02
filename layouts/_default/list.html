@@ -78,6 +78,14 @@
         'https://mp.weixin.qq.com/s/zZ0z53VTGe0ApQfhOTAfPg': {
           title: '学会Goland这几个跳转技巧的封神场面，编码有如神助，治愈你的鼠标之痛',
           cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=学会Goland这几个跳转技巧的封神场面 编码有如神助 治愈你的鼠标之痛 blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/SkQGcMm-jVfUXS29LqQliQ': {
+          title: 'VS Code这几个天花板般的技巧杀疯了，效率真顶，居然比Goland还强',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code这几个天花板般的技巧杀疯了 效率真顶 居然比Goland还强 blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/LwdLyVNFPQpwuC-xFMGk1w': {
+          title: 'Goland 2024.1终于支持DFA了，真真是bug的照妖镜',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Goland 2024.1终于支持DFA了，真真是bug的照妖镜, blog post cover, technology theme&image_size=landscape_16_9'
         }
       };
       
@@ -167,7 +175,7 @@
     
     <!-- 同步状态 -->
     <div class="sync-status">
-      [ SYNC ]: 9 / 9 切片已捕获
+      [ SYNC ]: 11 / 11 切片已捕获
     </div>
     
     <!-- 视图控制 -->
@@ -186,6 +194,19 @@
       {{ range .Site.RegularPages }}
       {{ if .Params.external_link }}
       <a href="{{ .Params.external_link }}" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="{{ with .Params.cover }}{{ . }}{{ else }}/images/gohugo-default-sample-hero-image.jpg{{ end }}" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              {{ .Title }}
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">{{ .Date.Format "2006-01-02" }}</div>
+          </div>
+        </div>
+      </a>
+      {{ else }}
+      <a href="{{ .Permalink }}" target="_blank" style="display: block; text-decoration: none;">
         <div class="card">
           <img src="{{ with .Params.cover }}{{ . }}{{ else }}/images/gohugo-default-sample-hero-image.jpg{{ end }}" alt="">
           <div class="card-body">

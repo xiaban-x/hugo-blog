@@ -23,6 +23,63 @@
 
     
 
+<script>
+
+async function getIPInfo() {
+  try {
+    
+    const response = await fetch('http://localhost:8080/api/ip');
+    const data = await response.json();
+    
+    if (data.error) {
+      console.error('IP 属地查询失败:', data.error);
+      return;
+    }
+    
+    
+    const regionParts = data.region.split('|');
+    let displayRegion = '';
+    
+    if (regionParts.length > 0) {
+      
+      if (regionParts[0] === '中国') {
+        if (regionParts[2]) {
+          displayRegion = regionParts[2];
+        } else {
+          displayRegion = regionParts[0];
+        }
+      } else {
+        
+        displayRegion = regionParts[0];
+      }
+    }
+    
+    
+    if (displayRegion) {
+      const ipInfoElement = document.createElement('div');
+      ipInfoElement.id = 'ip-info';
+      ipInfoElement.style.position = 'fixed';
+      ipInfoElement.style.bottom = '20px';
+      ipInfoElement.style.right = '20px';
+      ipInfoElement.style.padding = '10px';
+      ipInfoElement.style.background = 'rgba(255, 255, 255, 0.9)';
+      ipInfoElement.style.border = '1px solid #ddd';
+      ipInfoElement.style.borderRadius = '4px';
+      ipInfoElement.style.fontSize = '12px';
+      ipInfoElement.style.zIndex = '9999';
+      ipInfoElement.textContent = `IP 属地: ${displayRegion}`;
+      
+      document.body.appendChild(ipInfoElement);
+    }
+  } catch (error) {
+    console.error('获取 IP 属地时出错:', error);
+  }
+}
+
+
+window.addEventListener('DOMContentLoaded', getIPInfo);
+</script>
+
 
     
       

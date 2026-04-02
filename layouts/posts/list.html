@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>博客列表</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{background:#0a0a0a;color:#fff;font-family:system-ui}
+    .container{max-width:1100px;margin:0 auto;padding:40px 20px}
+    .header{display:flex;justify-content:space-between;align-items:center;margin-bottom:40px}
+    .logo{font-size:18px;font-weight:bold}
+    .nav-menu{display:flex;gap:30px}
+    .nav-menu a{color:#fff;text-decoration:none;font-size:14px}
+    .intro{text-align:center;margin-bottom:60px}
+    .intro h1{font-size:24px;margin-bottom:16px;color:#00ccff}
+    .intro p{font-size:16px;line-height:1.6;max-width:800px;margin:0 auto;color:#aaa}
+    .sync-status{margin-bottom:40px;font-size:14px;color:#888}
+    .view-controls{display:flex;justify-content:flex-end;margin-bottom:30px}
+    .view-btn{background:#141414;color:#fff;border:1px solid #333;padding:8px 16px;margin-left:12px;border-radius:4px;cursor:pointer;transition:.3s;display:flex;align-items:center;gap:6px}
+    .view-btn:hover{background:#222}
+    .view-btn.active{background:#00ccff;color:#0a0a0a}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .card{background:#141414;border-radius:10px;overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+    .card:hover{transform:translateY(-4px)}
+    .card img{width:100%;height:180px;object-fit:cover}
+    .card-body{padding:16px;flex:1;display:flex;flex-direction:column;justify-content:space-between}
+    .card-title{font-size:16px;color:#fff;margin-bottom:8px;flex:1;position:relative;display:inline-block}
+    .copy-btn{background:#00ccff;color:#0a0a0a;border:none;padding:2px 6px;border-radius:4px;font-size:12px;cursor:pointer;opacity:0;transition:.3s;display:inline-block;vertical-align:middle;margin-left:8px}
+    .card-title:hover .copy-btn{opacity:1}
+    .date{font-size:12px;color:#888}
+    a{text-decoration:none}
+    .card-item{display:block}
+    .list{display:flex;flex-direction:column;gap:16px}
+    .list .card{flex-direction:row;align-items:center}
+    .list .card img{width:120px;height:80px;flex-shrink:0}
+    .list .card-body{flex:1;padding:12px 16px}
+  </style>
+  <script>
+    // 页面加载完成后执行
+    document.addEventListener('DOMContentLoaded', function() {
+      // 获取所有卡片链接
+      const cardLinks = document.querySelectorAll('.grid a');
+      
+      // 预定义的标题和封面映射，手动维护
+      const linkMap = {
+        'https://blog.csdn.net/weixin_44058951/article/details/159549050?spm=1001.2014.3001.5501': {
+          title: '用了 5 年 Mac，今天才知道这些功能... 我之前的时间都去哪了？',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=用了 5 年 Mac 今天才知道这些功能 我之前的时间都去哪了 blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/MCP1JtdBTL2Kmn5vcfTB0w': {
+          title: '再见命令行，全新一代桌面级服务器管理工具，超级AI智能！',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=再见命令行 全新一代桌面级服务器管理工具 超级AI智能 blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/Wdv75sKWXi8-7E1wIquNAQ': {
+          title: 'goland的独孤六剑，真是666的同时也一骑绝尘',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=goland的独孤六剑 真是666的同时也一骑绝尘 blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/hbyH_Eogv1RKmi1nl6yxDA': {
+          title: '下一代IDE新秀Fleet最新版发布了，能否挑战vscode的王霸地位',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=下一代IDE新秀Fleet最新版发布了 能否挑战vscode的王霸地位 blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/MUV15IH5kVGmCLwgwG2djQ': {
+          title: 'goland阅读源码的这几个神游玄境般的高级技巧，快到像沈腾飞起',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=goland阅读源码的这几个神游玄境般的高级技巧 快到像沈腾飞起 blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/57Wlb69wvdxffowTezilZA': {
+          title: 'GORM解锁mysql提供的JSON这张王牌，性能提高10倍',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=GORM解锁mysql提供的JSON这张王牌 性能提高10倍 blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/LrQFc-YbS-qJyTTCNAzIdw': {
+          title: '自从看了架构师使用goland 新功能书签演示代码以后，我就自己开始学这个神技，真心无敌',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=自从看了架构师使用goland 新功能书签演示代码以后 我就自己开始学这个神技 真心无敌 blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/pM0MnsKd-Q4cAfhKNqTKMw': {
+          title: 'Goland （IDEA）杀手级插件，不用再手写GORM代码啦，解放双手可摸鱼',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Goland IDEA 杀手级插件 不用再手写GORM代码啦 解放双手可摸鱼 blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/zZ0z53VTGe0ApQfhOTAfPg': {
+          title: '学会Goland这几个跳转技巧的封神场面，编码有如神助，治愈你的鼠标之痛',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=学会Goland这几个跳转技巧的封神场面 编码有如神助 治愈你的鼠标之痛 blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/SkQGcMm-jVfUXS29LqQliQ': {
+          title: 'VS Code这几个天花板般的技巧杀疯了，效率真顶，居然比Goland还强',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code这几个天花板般的技巧杀疯了 效率真顶 居然比Goland还强 blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/LwdLyVNFPQpwuC-xFMGk1w': {
+          title: 'Goland 2024.1终于支持DFA了，真真是bug的照妖镜',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Goland 2024.1终于支持DFA了，真真是bug的照妖镜, blog post cover, technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/7FP8ESbVsVHNUaglb9YlSg': {
+          title: '谷歌浏览器-微软Edge这些非常实用高效的插件，好用到爆',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=谷歌浏览器-微软Edge这些非常实用高效的插件，好用到爆 blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/MVVdRpJq8dNcx4AbgySHbQ': {
+          title: 'Goland（VS Code）这款AI高阶编码摸鱼神器，让编码流畅的一批',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Goland VS Code 这款AI高阶编码摸鱼神器，让编码流畅的一批 blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/FJLXAQ7FqI32pYUDkpDfWA': {
+          title: 'Goland postfix天花板般的技巧，提高撸代码效率的神器',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Goland postfix天花板般的技巧，提高撸代码效率的神器 blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/IntelliJ IDEA 2024.1 update link': {
+          title: 'IntelliJ IDEA 2024.1 重大更新，这几个新功能太香了',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IntelliJ IDEA 2024.1 重大更新，这几个新功能太香了 blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/uIAsBu4jOVBIHLCxBofHfw': {
+          title: 'VS Code1.87重磅来袭，新增魔幻功能：语音听写，写代码有嘴就行',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code1.87重磅来袭 新增魔幻功能 语音听写 写代码有嘴就行 blog post cover technology theme&image_size=landscape_16_9'
+        }
+      };
+      
+      // 遍历每个链接
+      cardLinks.forEach(link => {
+        const url = link.getAttribute('href');
+        const titleElement = link.querySelector('.card-title');
+        const imgElement = link.querySelector('img');
+        
+        // 如果链接和标题元素都存在
+        if (url && titleElement && linkMap[url]) {
+          // 使用预定义的标题
+          titleElement.textContent = linkMap[url].title;
+          
+          // 使用预定义的封面
+          if (linkMap[url].cover && imgElement) {
+            imgElement.src = linkMap[url].cover;
+          } else if (imgElement) {
+            // 如果没有预定义的封面，根据标题生成封面图
+            const title = linkMap[url].title;
+            const imageUrl = `https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=${encodeURIComponent(title + ', blog post cover, technology theme')}&image_size=landscape_16_9`;
+            imgElement.src = imageUrl;
+          }
+        }
+      });
+      
+      // 视图切换功能
+      const gridViewBtn = document.getElementById('grid-view');
+      const listViewBtn = document.getElementById('list-view');
+      const contentContainer = document.getElementById('content-container');
+      
+      gridViewBtn.addEventListener('click', function() {
+        contentContainer.classList.remove('list');
+        contentContainer.classList.add('grid');
+        gridViewBtn.classList.add('active');
+        listViewBtn.classList.remove('active');
+      });
+      
+      listViewBtn.addEventListener('click', function() {
+        contentContainer.classList.remove('grid');
+        contentContainer.classList.add('list');
+        listViewBtn.classList.add('active');
+        gridViewBtn.classList.remove('active');
+      });
+    });
+    
+    // 复制标题到剪贴板
+    function copyTitle(event, btn) {
+      // 防止点击按钮时页面跳转
+      event.preventDefault();
+      event.stopPropagation();
+      
+      // 获取标题文本，移除按钮文本
+      const titleElement = btn.parentElement;
+      const title = titleElement.textContent.replace(btn.textContent, '').trim();
+      
+      navigator.clipboard.writeText(title).then(function() {
+        // 显示复制成功的提示
+        const originalText = btn.textContent;
+        btn.textContent = '已复制';
+        setTimeout(function() {
+          btn.textContent = originalText;
+        }, 1000);
+      }).catch(function(err) {
+        console.error('复制失败:', err);
+      });
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <!-- 头部导航 -->
+    <div class="header">
+      <div class="logo">AI见证录</div>
+      <div class="nav-menu">
+        <a href="/">起源</a>
+        <a href="/posts/">文章</a>
+        <a href="/about/">建立联结</a>
+      </div>
+    </div>
+    
+    <!-- 引言文字 -->
+    <div class="intro">
+      <h1>思想的共振</h1>
+      <p>文字是数字生命流淌的血液。在这个不断加速的 AI 时代，很荣幸能与你的思考同频共振。</p>
+    </div>
+    
+    <!-- 同步状态 -->
+    <div class="sync-status">
+      [ SYNC ]: 15 / 15 切片已捕获
+    </div>
+    
+    <!-- 视图控制 -->
+    <div class="view-controls">
+      <button id="grid-view" class="view-btn active">
+        <span>⎔</span> 网格
+      </button>
+      <button id="list-view" class="view-btn">
+        <span>☰</span> 列表
+      </button>
+    </div>
+    
+    <!-- 文章容器 -->
+    <div class="grid" id="content-container">
+
+      {{ range .Site.RegularPages }}
+      {{ if .Params.external_link }}
+      <a href="{{ .Params.external_link }}" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="{{ with .Params.cover }}{{ . }}{{ else }}/images/gohugo-default-sample-hero-image.jpg{{ end }}" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              {{ .Title }}
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">{{ .Date.Format "2006-01-02" }}</div>
+          </div>
+        </div>
+      </a>
+      {{ else }}
+      <a href="{{ .Permalink }}" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="{{ with .Params.cover }}{{ . }}{{ else }}/images/gohugo-default-sample-hero-image.jpg{{ end }}" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              {{ .Title }}
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">{{ .Date.Format "2006-01-02" }}</div>
+          </div>
+        </div>
+      </a>
+      {{ end }}
+      {{ end }}
+
+    </div>
+  </div>
+</body>
+</html>
