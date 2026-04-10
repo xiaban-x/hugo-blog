@@ -43,6 +43,106 @@
       
       
       const linkMap = {
+      'https://mp.weixin.qq.com/s/pS7tY6LHu5_9XBX7eOHLjg': {
+        title: 'Codex 来了!JetBrains IDE 现在能「自己写代码」了?',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Codex JetBrains IDE 编程 AI blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/j68FuIN0aK7ef_8vx2393A': {
+        title: '用 Ralph Wiggum 插件让 Claude Code 自动写完整项目',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Ralph Wiggum Claude Code 自动项目 AI blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/gGHetrVniJZ23HwKZusMGA': {
+        title: 'VS Code 文件搜索全攻略：从「找不着北」到「秒开文件」',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 文件搜索 攻略 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/CmLLAPPU0hfIymjonLdcxw': {
+        title: 'IDEA 重磅更新：「无 Agent」远程调试',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 远程调试 Spring Debugger blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/fMZ0jQ-czqDyTqtuKKdTuw': {
+        title: 'VS Code 成为首个全面支持 MCP Apps 的主流编辑器',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code MCP Apps AI 编程 交互式 UI blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/F7wn-FsyjmJCYsZbynqzeA': {
+        title: 'ACP Registry：统一 AI 编程代理的分发与更新标准',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=ACP Registry AI 编程代理 分发 更新标准 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/6T2kBPWtGMXJzB-eyH1tDg': {
+        title: 'JetBrains 25 岁了：AI时代IDEA 真的要倒下了吗？',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=JetBrains IDEA 25周年 AI 编程 IDE blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/gZsPG957lWkCKClPf9I6sg': {
+        title: 'IDEA 调试 Spring 看不到的真相，这个插件全揭开了',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA Spring Debugger 插件 调试 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/yhNmZaHIoe6IRN5qWVIqPQ': {
+        title: 'Qoder IDE 上线 database 功能：自动关联数据库，再也不用手写 sql 了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Qoder IDE database 功能 自动关联数据库 SQL blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/z0Ep6M1XfBl7vJ4DV7lqiw': {
+        title: 'Claude Code 官方支持 JetBrains IDE：深度集成指南',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Code JetBrains IDE 官方支持 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/eLbqp59VFk36BpxMqi6-EQ': {
+        title: '阿里版Claude Cowork 官宣：打工人的春天来了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=阿里 Claude Cowork 打工人的春天 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/TzCze4ioaRIoLM6Rkvbi8A': {
+        title: 'IDEA 2026.1 EAP 新特性：全面支持 Wayland，这次有点猛啊！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 2026.1 EAP Wayland Linux 集成开发环境 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/VYBzHSoeQGSf3t3gxzcpmg': {
+        title: '一个人就是一个团队，Claude Code 官宣新特性：Agent Team',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Code Agent Team 团队协作 AI智能体 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/RS4ubuZ1e2RzYcroAiaeqw': {
+        title: 'Claude Opus 4.6 正式发布：百万级别上下文，秒了 GPT5',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Opus 4.6 百万级别上下文 GPT5 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/VN3Qt-gjAYO3nWNB98R5nw': {
+        title: 'IDEA 2026.1 EAP 2 发布：Claude code 被优化，人已麻！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 2026.1 EAP 2 Claude code 优化 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/ZCYA_yTFHoFG7qOSKYXtyw': {
+        title: 'JetBrains 又官宣了一个新 AI 工具！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=JetBrains AI 工具 Console 平台 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/ACWkAkZJoAwRyXm-ozQAyA': {
+        title: 'IntelliJ IDEA 2026.1 EAP 1发布：新特性 AI 味有点强啊！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IntelliJ IDEA 2026.1 EAP 1 新特性 AI blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/E2DxDQ2MvMys_Lu_MXEZmw': {
+        title: 'VSCode 1.109：多智能体开发时代的开启',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VSCode 1.109 多智能体开发时代 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/FS-7TdT3wApIDPFjZH9IuA': {
+        title: 'VS Code GitLens 十大神技：彻底改变你在 VS Code 中的 Git 工作流',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code GitLens Git 工作流 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/1KvXj5UtssifbVWiIONOAA': {
+        title: 'IDEA 这个测试接口的好工具，效率提升 10x',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA HTTP客户端 测试接口 效率提升 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/UkwFMipdxqUbI8QSVigPBg': {
+        title: 'IntelliJ IDEA 2026.1 EAP 3发布：编码更加丝滑，回收站终于来了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IntelliJ IDEA 2026.1 EAP 3 编码丝滑 回收站 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/Vq67lNlI16G88HK-lXcdoA': {
+        title: 'VSCode 1.109 Chat UX 大升级！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VSCode 1.109 Chat UX AI 聊天 升级 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/zooahQ02RYBt0drr4xv3sA': {
+        title: 'VS Code 插件榜 top 10 ：装上起飞！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 插件榜 top 10 装上起飞 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/ndoX3ZHsqnYD1XbQrjZOTA': {
+        title: 'VSCode 1.109：多智能体开发时代的开启',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VSCode 1.109 多智能体开发时代的开启 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/VPuzqZADirGC1MM5r6apTg': {
+        title: '这些 IDEA 技巧没用上，你可能少了一大半摸鱼的时间！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 技巧 摸鱼 时间 blog post cover technology theme&image_size=landscape_16_9'
+      },
       'https://mp.weixin.qq.com/s/5RbQkgPPtpKC_CQzpRgInA': {
         title: 'Zed IDE 官宣：全新「彩虹括号」，又一次吊打了 VS Code？',
         cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Zed IDE rainbow brackets blog post cover technology theme&image_size=landscape_16_9'
@@ -348,7 +448,7 @@
         cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Go开始搞HTTP3新提案正式启动Go性能又要起飞 blog post cover technology theme&image_size=landscape_16_9'
       },
       'https://mp.weixin.qq.com/s/zAvzYQgUKatm1T1gu8jMZQ': {
-        title: "蚂蚁又开源了一个顶级项目：LLVM加持的Java"筋斗云"，为Java续命？",
+        title: '蚂蚁又开源了一个顶级项目：LLVM加持的Java「筋斗云」，为Java续命？',
         cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=蚂蚁又开源了一个顶级项目LLVM加持的Java筋斗云为Java续命 blog post cover technology theme&image_size=landscape_16_9'
       },
       'https://mp.weixin.qq.com/s/_rJ-UCvtER3NjMgXEyIECw': {
@@ -882,8 +982,132 @@
         'https://mp.weixin.qq.com/s/u_i3SsZ3yXS9aafVfn5i8Q': {
           title: 'Copilot 重构十技巧：让代码重构像聊天一样简单',
           cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Copilot refactoring tips blog post cover technology theme&image_size=landscape_16_9'
-        }
-      };
+        },
+        'https://mp.weixin.qq.com/s/JY9VhDMKvLpg4vyYZgx2Sg': {
+          title: 'VS Code重磅更新：不再免费了！',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code paid update blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/gxpK5fHGDXWNVsKcvnJ_ew': {
+          title: 'IntelliJ IDEA 全新 Islands Theme 深度体验：更柔和、更清晰、更专注！',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IntelliJ IDEA Islands Theme blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/0vjvuqu7RXILCpovD11UaQ': {
+          title: 'VS Code 1.107 重磅更新：AI 交互模型全面升级！',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 1.107 AI update blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/Dc5PCkDYarVz7OL34ibuYA': {
+          title: 'Antigravity IDE 深度体验：这是IDE的未来，还是程序员的乌托邦？',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Antigravity IDE blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/-NodKO4GO92lgcKUbKx73A': {
+          title: 'Cursor 的 bug 太多了：直接收购一个 AI 代码审查公司来修！',
+          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Cursor acquires Graphite blog post cover technology theme&image_size=landscape_16_9'
+        },
+        'https://mp.weixin.qq.com/s/mrXAqucEOVWgv9pxoKEpdw': {
+        title: 'VS Code 用户第一次打开 Zed：瞳孔地震了 3 秒',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Zed vs VS Code settings blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/zqOs7KyJ1F-SUJ7o6zjoSw': {
+        title: '微软悄悄塞了个「时光机」进 VS Code，祖传代码终于有救了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code modernization tool blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/kpo7MNbzpOgjFBA78pVCwQ': {
+        title: '全球首个 AI 原生 IDE 来了！JetBrains AIR 正式发布',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=JetBrains AIR AI-first IDE blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/uZaZBEpC805TwnJnKAdp-w': {
+        title: 'Windsurf Wave 13 深度体验：AI 编程的「冲浪」新时代！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Windsurf Wave 13 AI programming blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/6JdEuxk0fFyhX3-zqjyCCA': {
+        title: 'VS Code Agent Skills 实战指南：让你的 Copilot 学会「看家本领」！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code Agent Skills tutorial blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/IGDbFfEkrBR8Qu6Yl24ztA': {
+        title: 'JetBrains NES 重磅发布：让你的 IDEA 学会「未卜先知」！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=JetBrains NES Next Edit Suggestions blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/XLc1ojsdbqf44_CWA98lbQ': {
+        title: 'Zed IDE 6 个隐藏技巧：让效率狂飙的进阶指南',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Zed IDE hidden tips tutorial blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/DUvOEFZL7o7vBwK5RvfUvg': {
+        title: 'AI 编程终极心法：Claude Code 之父的 13 条实战技巧',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Code AI programming blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/wA8FjXB-HwDDYTHOBVnvaQ': {
+        title: 'Qwen Code 0.5.0 正式发布：我给自己养了四个下属！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Qwen Code 0.5.0 AI programming tool blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/kwHVIAZJW4BGv-eZvpLF2w': {
+        title: 'Qwen Code v0.6.0 技能市场正式开放：你的「电子松鼠」已上岗！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Qwen Code v0.6.0 Skills blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/luHGmPmF8GtvWFOOmurZ8A': {
+        title: '大厂「拔网线」实录：快手也加入了「反 Cursor」队列',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Big tech companies ban AI programming tools blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/rr402nZJhc_edM5z_Ua0uw': {
+        title: 'Claude Code 桌面版官宣：AI 编程学会「分身术」',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Code desktop version multi-session blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/N9smF1ONHveCvrrGSaRMow': {
+        title: 'Vite 8 重磅发布：统一引擎 Rolldown 带来全链路提速！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Vite 8 Rolldown Rust blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/kbHk_E1Gjqp3Ingvaf_2pA': {
+        title: 'VS Code 1.108 携 AI Agent Skills 重磅更新：你的 Copilot 现在会「学技能」了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 1.108 AI Agent Skills blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/mdFeAxMIqSo1q1PaDITs_g': {
+        title: '2025 年最值得升级的 6 个开发者工具：效率提升 300% 的秘密武器',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Best developer tools 2025 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/vGUL0W_TUOJJT11VP3c9qA': {
+        title: 'VS Code 1.107 Terminal Suggest：终端命令自动补全终于来了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code Terminal Suggest auto complete blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/GyuwhkRiY_PLtIWB-IHcFw': {
+        title: 'Cursor 这几个全新开挂玩法，最后一个吹爆了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Cursor 全新玩法 AI编程 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/VuqVF32lclOZE7RPELpnlQ': {
+        title: 'Claude 最新智能体 Cowork 正式发布：让普通人都能用的 Claude Code！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude CoWork 智能体 AI编程 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/dIfveOFBnt8XbEXNyD56yw': {
+        title: 'Claude Code2.1.3：当 AI 编程助手开始"自我整理"，开发者终于能睡个好觉了',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Code 2.1.3 AI 编程助手 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/r5eXJSBEjt7ZMxvvN4C55g': {
+        title: 'Google Antigravity官宣：彻底支持Agent Skill！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Google Antigravity Agent Skill MCP blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/PA1-Ai4JboiEOM1OXS6PRw': {
+        title: 'Cursor CLI 迎来史诗级更新！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Cursor CLI 史诗级更新 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/uly46BTfpM0vPtfokmEZzA': {
+        title: 'Maven 提速 3~5 倍！mvnd = Maven + 守护进程，终于不用等编译了',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Maven mvnd 守护进程 提速 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/tq5kE4fXtV6KLNFCyq6VgA': {
+        title: '5 个真正改变工作流的 VS Code 扩展',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=5个改变工作流的VS Code扩展 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/Sc09B_Bs7NfQyxhWLAXwuQ': {
+        title: 'Git Worktrees + Claude Code Subagents = 平行宇宙开发流',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Git Worktrees Claude Code 平行宇宙开发 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/IKDMLdYXtifB9uaSICbpug': {
+        title: 'Trae Skill 实战：用 AI 打造你的专属代码生成助手',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Trae Skill AI 代码生成助手 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/tKnfQ4Q3OOt4N0LH449vFw': {
+        title: 'VS Code 必备插件：Claude Code 手把手安装使用指南',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Code VS Code 插件安装使用 blog post cover technology theme&image_size=landscape_16_9'
+      }
+    };
       
       
       cardLinks.forEach(link => {
@@ -949,6 +1173,25 @@
         console.error('复制失败:', err);
       });
     }
+    
+    
+    function switchView(viewType) {
+      const contentContainer = document.getElementById('content-container');
+      const gridViewBtn = document.getElementById('grid-view');
+      const listViewBtn = document.getElementById('list-view');
+      
+      if (viewType === 'grid') {
+        contentContainer.classList.remove('list');
+        contentContainer.classList.add('grid');
+        gridViewBtn.classList.add('active');
+        listViewBtn.classList.remove('active');
+      } else if (viewType === 'list') {
+        contentContainer.classList.remove('grid');
+        contentContainer.classList.add('list');
+        listViewBtn.classList.add('active');
+        gridViewBtn.classList.remove('active');
+      }
+    }
   </script>
 </head>
 <body>
@@ -971,21 +1214,784 @@
     
     
     <div class="sync-status">
-      [ SYNC ]: 209 / 209 切片已捕获
+      [ SYNC ]: 238 / 238 切片已捕获
     </div>
     
     
     <div class="view-controls">
-      <button id="grid-view" class="view-btn active">
+      <button id="grid-view" class="view-btn active" onclick="switchView('grid')">
         <span>⎔</span> 网格
       </button>
-      <button id="list-view" class="view-btn">
+      <button id="list-view" class="view-btn" onclick="switchView('list')">
         <span>☰</span> 列表
       </button>
     </div>
     
     
     <div class="grid" id="content-container">
+      
+      <a href="https://mp.weixin.qq.com/s/Vq67lNlI16G88HK-lXcdoA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VSCode 1.109 Chat UX AI 聊天 升级 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VSCode 1.109 Chat UX 大升级！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-22</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/UkwFMipdxqUbI8QSVigPBg" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IntelliJ IDEA 2026.1 EAP 3 编码丝滑 回收站 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              IntelliJ IDEA 2026.1 EAP 3发布：编码更加丝滑，回收站终于来了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-21</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/FS-7TdT3wApIDPFjZH9IuA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code GitLens Git 工作流 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code GitLens 十大神技：彻底改变你在 VS Code 中的 Git 工作流
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-21</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/1KvXj5UtssifbVWiIONOAA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA HTTP客户端 测试接口 效率提升 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              IDEA 这个测试接口的好工具，效率提升 10x
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-21</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/E2DxDQ2MvMys_Lu_MXEZmw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VSCode 1.109 多智能体开发时代 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VSCode 1.109：多智能体开发时代的开启
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-21</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/ACWkAkZJoAwRyXm-ozQAyA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IntelliJ IDEA 2026.1 EAP 1 新特性 AI blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              IntelliJ IDEA 2026.1 EAP 1发布：新特性 AI 味有点强啊！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-21</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/zooahQ02RYBt0drr4xv3sA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 插件榜 top 10 装上起飞 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code 插件榜 top 10 ：装上起飞！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-21</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/ZCYA_yTFHoFG7qOSKYXtyw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=JetBrains AI 工具 Console 平台 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              JetBrains 又官宣了一个新 AI 工具！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-21</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/VN3Qt-gjAYO3nWNB98R5nw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 2026.1 EAP 2 Claude code 优化 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              IDEA 2026.1 EAP 2 发布：Claude code 被优化，人已麻！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-20</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/RS4ubuZ1e2RzYcroAiaeqw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Opus 4.6 百万级别上下文 GPT5 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Claude Opus 4.6 正式发布：百万级别上下文，秒了 GPT5
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-20</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/ndoX3ZHsqnYD1XbQrjZOTA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VSCode 1.109 多智能体开发时代的开启 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VSCode 1.109：多智能体开发时代的开启
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-20</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/VYBzHSoeQGSf3t3gxzcpmg" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Code Agent Team 团队协作 AI智能体 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              一个人就是一个团队，Claude Code 官宣新特性：Agent Team
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-20</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/TzCze4ioaRIoLM6Rkvbi8A" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 2026.1 EAP Wayland Linux 集成开发环境 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              IDEA 2026.1 EAP 新特性：全面支持 Wayland，这次有点猛啊！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-20</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/eLbqp59VFk36BpxMqi6-EQ" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=阿里 Claude Cowork 打工人的春天 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              阿里版Claude Cowork 官宣：打工人的春天来了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-20</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/VPuzqZADirGC1MM5r6apTg" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 技巧 摸鱼 时间 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              这些 IDEA 技巧没用上，你可能少了一大半摸鱼的时间！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-20</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/z0Ep6M1XfBl7vJ4DV7lqiw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Code JetBrains IDE 官方支持 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Claude Code 官方支持 JetBrains IDE：深度集成指南
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-20</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/yhNmZaHIoe6IRN5qWVIqPQ" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Qoder IDE database 功能 自动关联数据库 SQL blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Qoder IDE 上线 database 功能：自动关联数据库，再也不用手写 sql 了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-20</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/gZsPG957lWkCKClPf9I6sg" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA Spring Debugger 插件 调试 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              IDEA 调试 Spring 看不到的真相，这个插件全揭开了
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-20</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/6T2kBPWtGMXJzB-eyH1tDg" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=JetBrains IDEA 25周年 AI 编程 IDE blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              JetBrains 25 岁了：AI时代IDEA 真的要倒下了吗？
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-20</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/F7wn-FsyjmJCYsZbynqzeA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=ACP Registry AI 编程代理 分发 更新标准 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              ACP Registry：统一 AI 编程代理的分发与更新标准
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-20</div>
+          </div>
+        </div>
+      </a>
+      
+      <a href="https://mp.weixin.qq.com/s/fMZ0jQ-czqDyTqtuKKdTuw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code MCP Apps AI 编程 交互式 UI blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code 成为首个全面支持 MCP Apps 的主流编辑器
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-20</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/CmLLAPPU0hfIymjonLdcxw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 远程调试 Spring Debugger blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              IDEA 重磅更新：「无 Agent」远程调试
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-20</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/pS7tY6LHu5_9XBX7eOHLjg" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Codex JetBrains IDE 编程 AI blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Codex 来了!JetBrains IDE 现在能「自己写代码」了?
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-19</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/j68FuIN0aK7ef_8vx2393A" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Ralph Wiggum Claude Code 自动项目 AI blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              用 Ralph Wiggum 插件让 Claude Code 自动写完整项目
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-19</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/gGHetrVniJZ23HwKZusMGA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 文件搜索 攻略 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code 文件搜索全攻略：从「找不着北」到「秒开文件」
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-19</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/IKDMLdYXtifB9uaSICbpug" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Trae Skill AI 代码生成助手 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Trae Skill 实战：用 AI 打造你的专属代码生成助手
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-18</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/tKnfQ4Q3OOt4N0LH449vFw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Code VS Code 插件安装使用 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code 必备插件：Claude Code 手把手安装使用指南
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-18</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/tq5kE4fXtV6KLNFCyq6VgA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=5个改变工作流的VS Code扩展 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              5 个真正改变工作流的 VS Code 扩展
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-17</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/Sc09B_Bs7NfQyxhWLAXwuQ" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Git Worktrees Claude Code 平行宇宙开发 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Git Worktrees + Claude Code Subagents = 平行宇宙开发流
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-17</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/PA1-Ai4JboiEOM1OXS6PRw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Cursor CLI 史诗级更新 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Cursor CLI 迎来史诗级更新！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-16</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/uly46BTfpM0vPtfokmEZzA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Maven mvnd 守护进程 提速 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Maven 提速 3~5 倍！mvnd = Maven + 守护进程，终于不用等编译了
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-16</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/r5eXJSBEjt7ZMxvvN4C55g" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Google Antigravity Agent Skill MCP blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Google Antigravity官宣：彻底支持Agent Skill！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-15</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/dIfveOFBnt8XbEXNyD56yw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Code 2.1.3 AI 编程助手 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Claude Code2.1.3：当 AI 编程助手开始"自我整理"，开发者终于能睡个好觉了
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-15</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/VuqVF32lclOZE7RPELpnlQ" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude CoWork 智能体 AI编程 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Claude 最新智能体 Cowork 正式发布：让普通人都能用的 Claude Code！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-15</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/mdFeAxMIqSo1q1PaDITs_g" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Best developer tools 2025 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              2025 年最值得升级的 6 个开发者工具：效率提升 300% 的秘密武器
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-14</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/kbHk_E1Gjqp3Ingvaf_2pA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 1.108 AI Agent Skills blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code 1.108 携 AI Agent Skills 重磅更新：你的 Copilot 现在会「学技能」了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-14</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/N9smF1ONHveCvrrGSaRMow" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Vite 8 Rolldown Rust blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Vite 8 重磅发布：统一引擎 Rolldown 带来全链路提速！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-14</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/GyuwhkRiY_PLtIWB-IHcFw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Cursor 全新玩法 AI编程 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Cursor 这几个全新开挂玩法，最后一个吹爆了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-14</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/vGUL0W_TUOJJT11VP3c9qA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code Terminal Suggest auto complete blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code 1.107 Terminal Suggest：终端命令自动补全终于来了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-14</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/rr402nZJhc_edM5z_Ua0uw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Code desktop version multi-session blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Claude Code 桌面版官宣：AI 编程学会「分身术」
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-14</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/luHGmPmF8GtvWFOOmurZ8A" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Big tech companies ban AI programming tools blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              大厂「拔网线」实录：快手也加入了「反 Cursor」队列
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-14</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/kwHVIAZJW4BGv-eZvpLF2w" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Qwen Code v0.6.0 Skills blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Qwen Code v0.6.0 技能市场正式开放：你的「电子松鼠」已上岗！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-14</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/wA8FjXB-HwDDYTHOBVnvaQ" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Qwen Code 0.5.0 AI programming tool blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Qwen Code 0.5.0 正式发布：我给自己养了四个下属！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-14</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/DUvOEFZL7o7vBwK5RvfUvg" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Code AI programming blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              AI 编程终极心法：Claude Code 之父的 13 条实战技巧
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-14</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/XLc1ojsdbqf44_CWA98lbQ" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Zed IDE hidden tips tutorial blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Zed IDE 6 个隐藏技巧：让效率狂飙的进阶指南
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-14</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/IGDbFfEkrBR8Qu6Yl24ztA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=JetBrains NES Next Edit Suggestions blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              JetBrains NES 重磅发布：让你的 IDEA 学会「未卜先知」！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/uZaZBEpC805TwnJnKAdp-w" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Windsurf Wave 13 AI programming blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Windsurf Wave 13 深度体验：AI 编程的「冲浪」新时代！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/6JdEuxk0fFyhX3-zqjyCCA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code Agent Skills tutorial blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code Agent Skills 实战指南：让你的 Copilot 学会「看家本领」！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/zqOs7KyJ1F-SUJ7o6zjoSw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code modernization tool blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              微软悄悄塞了个「时光机」进 VS Code，祖传代码终于有救了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/kpo7MNbzpOgjFBA78pVCwQ" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=JetBrains AIR AI-first IDE blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              全球首个 AI 原生 IDE 来了！JetBrains AIR 正式发布
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/mrXAqucEOVWgv9pxoKEpdw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Zed vs VS Code settings blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code 用户第一次打开 Zed：瞳孔地震了 3 秒
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-12</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/-NodKO4GO92lgcKUbKx73A" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Cursor acquires Graphite blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Cursor 的 bug 太多了：直接收购一个 AI 代码审查公司来修！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-12</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/Dc5PCkDYarVz7OL34ibuYA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Antigravity IDE blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Antigravity IDE 深度体验：这是IDE的未来，还是程序员的乌托邦？
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-12</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/0vjvuqu7RXILCpovD11UaQ" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 1.107 AI update blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code 1.107 重磅更新：AI 交互模型全面升级！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-12</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/gxpK5fHGDXWNVsKcvnJ_ew" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IntelliJ IDEA Islands Theme blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              IntelliJ IDEA 全新 Islands Theme 深度体验：更柔和、更清晰、更专注！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-12</div>
+          </div>
+        </div>
+      </a>
+
+      
+      <a href="https://mp.weixin.qq.com/s/JY9VhDMKvLpg4vyYZgx2Sg" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code paid update blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code重磅更新：不再免费了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-12</div>
+          </div>
+        </div>
+      </a>
 
       
       <a href="https://mp.weixin.qq.com/s/u_i3SsZ3yXS9aafVfn5i8Q" target="_blank" style="display: block; text-decoration: none;">
@@ -3324,6 +4330,74 @@
         </div>
       </a>
 
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
       
       
       
