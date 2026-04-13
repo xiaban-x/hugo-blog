@@ -43,6 +43,14 @@
       
       // 预定义的标题和封面映射，手动维护
       const linkMap = {
+      'https://mp.weixin.qq.com/s/6n7xa2bZQq7nxjp8CsOmPQ': {
+        title: 'VS Code Agent 工具完全指南：扩展 AI 能力',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code Agent 工具完全指南 扩展 AI 能力 内置工具 MCP 扩展工具 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/9EsrFLs-fO6xUidw_Q4HgQ': {
+        title: 'IDEA 2026.1全新调试新特性：效率必须给到夯爆了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 2026.1全新调试新特性 效率必须给到夯爆了 Spring Debugger blog post cover technology theme&image_size=landscape_16_9'
+      },
       'https://mp.weixin.qq.com/s/pS7tY6LHu5_9XBX7eOHLjg': {
         title: 'Codex 来了!JetBrains IDE 现在能「自己写代码」了?',
         cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Codex JetBrains IDE 编程 AI blog post cover technology theme&image_size=landscape_16_9'
@@ -131,7 +139,43 @@
         title: 'VSCode 1.109 Chat UX 大升级！',
         cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VSCode 1.109 Chat UX AI 聊天 升级 blog post cover technology theme&image_size=landscape_16_9'
       },
-      'https://mp.weixin.qq.com/s/zooahQ02RYBt0drr4xv3sA': {
+      'https://mp.weixin.qq.com/s/o_pl-wiF-brUC_kETknVVQ': {
+        title: '又整新活， IDEA 2025.3.3发布：骚操作，跟不上了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 2025.3.3 发布 新特性 骚操作 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/78lvgpm146mjQFSpTYKBaA': {
+        title: 'Cursor 2.5 又扔出了一个 AI 新玩具！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Cursor 2.5 AI 插件 新功能 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/88sAgDouN4JRMoyk4qzv5w': {
+        title: 'IDEA 不搞 AI 编程，却执着于编码体验，传统 IDE还有未来吗？',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 编码体验 光标动画 编辑器更新 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/rQZ6-tBIpglpNzBbHLwRQA': {
+        title: 'Jetbrains 联手 VS Code ：这个新插件太香了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Jetbrains VS Code Java to Kotlin 插件 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/f74PmMlt9lMLHejB-p3_gg': {
+        title: 'Claude Code Security 震撼发布：AI 安全审查新时代来临',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Code Security AI 安全审查 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/7r31BRQwgifU0mwoikA-Lg': {
+        title: 'Cursor官宣全新 Cloud Agent：这个有点猛了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Cursor Cloud Agent AI 编程 虚拟机 cloud computing blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/PE72aQOOV91BD-UpuGSf8A': {
+        title: 'Zed 推出分栏 Diff ：比 VSCode 更快、更智能的Git体验！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Zed editor 分栏 Diff 代码审查 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/mkvyfrZh9pmNelxD7_XDGQ': {
+        title: 'Dropstone IDE 体验：无限上下文的 AI 编程神器',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Dropstone IDE AI 编程 无限上下文 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/s1HvaJG3n92JiX4LBYAosw': {
+        title: '尤雨溪官宣：前端新工具来了，比Prettier快45倍！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=oxfmt oxlint 前端工具 Prettier 性能对比 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/PE72aQOOV91BD-UpuGSf8A': {
         title: 'VS Code 插件榜 top 10 ：装上起飞！',
         cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 插件榜 top 10 装上起飞 blog post cover technology theme&image_size=landscape_16_9'
       },
@@ -771,6 +815,134 @@
         title: '未来可能会被淘汰的编程语言',
         cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=未来可能会被淘汰的编程语言 blog post cover technology theme&image_size=landscape_16_9'
       },
+      'https://mp.weixin.qq.com/s/UgEQTqwzpUoaKp29DFAL3A': {
+        title: 'VS Code 进阶指南：高频快捷键与高效工作流',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 进阶指南 快捷键 工作流 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/-umeSYNf9jFkaAr3FIC7PA': {
+        title: 'Zed IDE 全新高效技巧：键盘流玩家的最爱',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Zed IDE 高效技巧 键盘流 多项目搜索 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/46kixCymqG_o6YT_aiCs7A': {
+        title: 'IDEA 2026.1 EAP 4 发布：新特性太丝滑了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 2026.1 EAP 4 新特性 Git 自动化 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/MfJDm7q5vwv-xDTrz0-ztg': {
+        title: 'VSCode AI 新终端官宣了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VSCode AI 新终端 Copilot CLI blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/IYJHGF-RBJY-7nqyUOmjWA': {
+        title: 'JetBrains官宣：这个知名软件又倒下了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=JetBrains Code With Me 关停 结对编程 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/hvlIGnEhBly0OoJv0Wix8g': {
+        title: 'Qwen Code v0.13 发布：AI 这波更新有点猛了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Qwen Code v0.13 AI代码审查 Hooks扩展 多模型竞技场 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/HwebVIY41bcjPOXkoVtM8Q': {
+        title: 'VS Code 王座动摇？Zed IDE 背靠亚马逊正在悄悄"偷家"',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Zed IDE 亚马逊 AWS Rust编辑器 VSCode竞争对手 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/rAjY8sbUF9_C0KyfPTgGFA': {
+        title: 'IDEA 2026.1 良心发现：AI 建议免费无限用了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 2026.1 AI建议 Next Edit Suggestions 免费补全 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/qfW5Ng4pxahmPHhwKYy1qA': {
+        title: 'VS Code 1.113 发布：这次真的有点强！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 1.113 Agent体验 Chat体验 MCP服务器 调试日志 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/TkK0yyzOLJzCk3lzBcmc4Q': {
+        title: 'IDEA 2026.1官宣AI新特性：体验从未如此丝滑！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 2026.1 AI新特性 键 后缀模板 代码补全 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/MCP1JtdBTL2Kmn5vcfTB0w': {
+        title: 'VSCode 官宣：全新默认主题',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VSCode 1.113 新默认主题 深色模式 浅色模式 自签名证书 浏览器标签管理 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/StW9iq7laf1rlXo9a-ORsg': {
+        title: 'GoLand 2026.1 正式发布！人已麻！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=GoLand 2026.1 Go 1.26 语法更新 AI 代理 ACP Registry blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/wZjTUvwtCw1Tea0N_YqsFQ': {
+        title: 'IDEA 2026.1 正式发布：AI 编程进入开放平台时代！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IntelliJ IDEA 2026.1 AI 开放平台 ACP 协议 编程 IDE blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/RzqY-D8qRHGJAx9PJTOwhg': {
+        title: 'Qwen Code + Zed = 超高速编辑器 + 智能 AI 助手！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Qwen Code Zed IDE AI 编程 编辑器 ACP 协议 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/ncxJMR0S2_ZeLcyzwADBXA': {
+        title: 'VS Code 这个骚操作，玩的真的 6！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 折叠技巧 代码折叠 快捷键 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/30l_WyGsYeh4kphk_BoBTA': {
+        title: 'JetBrains AI 实验插件发布：Recap 和 Insights 主动式 AI 体验',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=JetBrains AI Recap Insights 主动式AI IDE插件 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/dKkB6n_zHIgfgvbuQdyf3A': {
+        title: '苹果也玩性价比了？MacBook Neo 只要 $599！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=MacBook Neo Apple MacBook Pro Air 廉价笔记本 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/ZFeoz7c3jPGU7zlASAwUkg': {
+          title: 'VS Code 1.112 发布：Agent 体验彻底升级！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Trae IDE 1.0 AI 编程 IDE Chinese startup blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/yBbJ2Bq7lAntczwsiNXLDg': {
+        title: 'Qwen Code 0.12.0 发布：新特性太感人了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Qwen Code 0.12.0 Hooks 自动化 VS Code 侧边栏 MCP AI 编程 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/ZwhnQokOuQ070m8Jij07KQ': {
+        title: '微软官宣 PostgreSQL 扩展登陆 VS Code！数据库管理 + 代码开发，一个窗口全搞定',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code PostgreSQL 扩展 数据库管理 SQL AI Copilot blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/W50iH1Jfgmzk6Qde74r5oA': {
+        title: 'VS Code 又整新活！相当炸裂！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 新特性 Autopilot Agent 调试 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/JdeybU5Y63P7BRF-UmgUiA': {
+        title: 'VS Code 终端新特性：终于支持图形渲染了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 终端 图形渲染 Kitty 协议 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/n99OdincLQ11NiGPuIe0Mw': {
+        title: 'Qwen Code v0.9.0 重磅发布：支持 IDEA 级别编码能力！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Qwen Code v0.9.0 扩展系统 LSP 支持 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/ueJqjZOsj7nPlWJjRZs1hg': {
+        title: 'Github 狂取12k star，终端版Postman，也太炫酷了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Posting API测试工具 终端 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/LOVPT5eI5ISO8aFXrgK1nw': {
+        title: 'JetBrains Junie CLI ：全能终端智能体',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=JetBrains Junie CLI 终端智能体 AI blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/0frVPbENFw7Djtj1au5MSw': {
+        title: '技术总监悄悄秀了一把 VS Code 神技，被我狠狠学到了！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=GitHub CLI 扩展 命令行 工具 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/D0rbGGmu-Dv2AYBY5WFlCA': {
+        title: 'Claude Code /loop：AI 定时任务新王当立！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Code loop 定时任务 AI 自动化 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/Mpo6O2-sadvmK4eCRmAo1Q': {
+        title: 'VS Code 又发布了一个 Agent 新玩具！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code Copilot Agent 插件 安装配置 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/Rtx5Ae05dnmQPJY5IYLSHw': {
+        title: 'VS Code Browser Agent：AI 全自动写代码、测试、调试一条龙',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code Browser Agent AI 自动编程 测试调试 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/La0wA5GJKswec_Z0LePpAw': {
+        title: 'JetBrains IDE 与 Cursor 集成：AI编程生态的开放未来',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=JetBrains Cursor ACP 协议 AI编程 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/G00Ee9fJx4xyg1pUtMYaUA': {
+        title: 'GitHub Copilot 长距离 NES ：AI 助手终于治好了"近视眼"',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=GitHub Copilot NES AI 助手 长距离编辑建议 blog post cover technology theme&image_size=landscape_16_9'
+      },
+      'https://mp.weixin.qq.com/s/wTmzfBQEM6fAv7JsGd0mMQ': {
+        title: 'Zed IDE 又扔出了一个新玩具，确实比 VS Code 清新优雅！',
+        cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Zed IDE 新玩具 清新 优雅 blog post cover technology theme&image_size=landscape_16_9'
+      },
       'https://mp.weixin.qq.com/s/lw-sJIyo61wF1f4PzXCynA': {
         title: 'macOS这几个天花板的手势技巧，瞬间让效率拉爆到YYDS起来',
         cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=macOS 手势技巧 效率提升 blog post cover technology theme&image_size=landscape_16_9'
@@ -790,10 +962,6 @@
         'https://blog.csdn.net/weixin_44058951/article/details/159549050?spm=1001.2014.3001.5501': {
           title: '用了 5 年 Mac，今天才知道这些功能... 我之前的时间都去哪了？',
           cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=用了 5 年 Mac 今天才知道这些功能 我之前的时间都去哪了 blog post cover technology theme&image_size=landscape_16_9'
-        },
-        'https://mp.weixin.qq.com/s/MCP1JtdBTL2Kmn5vcfTB0w': {
-          title: '再见命令行，全新一代桌面级服务器管理工具，超级AI智能！',
-          cover: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=再见命令行 全新一代桌面级服务器管理工具 超级AI智能 blog post cover technology theme&image_size=landscape_16_9'
         },
         'https://mp.weixin.qq.com/s/Wdv75sKWXi8-7E1wIquNAQ': {
           title: 'goland的独孤六剑，真是666的同时也一骑绝尘',
@@ -1172,8 +1340,14 @@
       }).catch(function(err) {
         console.error('复制失败:', err);
       });
+    // 同步状态
+      const syncElement = document.querySelector('.sync-status');
+      if (syncElement) {
+        const totalCards = cardLinks.length;
+        syncElement.innerHTML = '[ SYNC ]: ' + totalCards + ' / ' + totalCards + ' 切片已捕获';
+      }
     }
-    
+
     // 视图切换函数
     function switchView(viewType) {
       const contentContainer = document.getElementById('content-container');
@@ -1229,6 +1403,552 @@
     
     <!-- 文章容器 -->
     <div class="grid" id="content-container">
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/6n7xa2bZQq7nxjp8CsOmPQ" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code Agent 工具完全指南 扩展 AI 能力 内置工具 MCP 扩展工具 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code Agent 工具完全指南：扩展 AI 能力
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/9EsrFLs-fO6xUidw_Q4HgQ" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 2026.1全新调试新特性 效率必须给到夯爆了 Spring Debugger blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              IDEA 2026.1全新调试新特性：效率必须给到夯爆了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/hvlIGnEhBly0OoJv0Wix8g" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Qwen Code v0.13 AI代码审查 Hooks扩展 多模型竞技场 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Qwen Code v0.13 发布：AI 这波更新有点猛了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/HwebVIY41bcjPOXkoVtM8Q" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Zed IDE 亚马逊 AWS Rust编辑器 VSCode竞争对手 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code 王座动摇？Zed IDE 背靠亚马逊正在悄悄"偷家"
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/rAjY8sbUF9_C0KyfPTgGFA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 2026.1 AI建议 Next Edit Suggestions 免费补全 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              IDEA 2026.1 良心发现：AI 建议免费无限用了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/qfW5Ng4pxahmPHhwKYy1qA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 1.113 Agent体验 Chat体验 MCP服务器 调试日志 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code 1.113 发布：这次真的有点强！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/TkK0yyzOLJzCk3lzBcmc4Q" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 2026.1 AI新特性 键 后缀模板 代码补全 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              IDEA 2026.1官宣AI新特性：体验从未如此丝滑！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/MCP1JtdBTL2Kmn5vcfTB0w" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VSCode 1.113 新默认主题 深色模式 浅色模式 自签名证书 浏览器标签管理 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VSCode 官宣：全新默认主题
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/StW9iq7laf1rlXo9a-ORsg" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=GoLand 2026.1 Go 1.26 语法更新 AI 代理 ACP Registry blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              GoLand 2026.1 正式发布！人已麻！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/wZjTUvwtCw1Tea0N_YqsFQ" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IntelliJ IDEA 2026.1 AI 开放平台 ACP 协议 编程 IDE blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              IDEA 2026.1 正式发布：AI 编程进入开放平台时代！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/RzqY-D8qRHGJAx9PJTOwhg" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Qwen Code Zed IDE AI 编程 编辑器 ACP 协议 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Qwen Code + Zed = 超高速编辑器 + 智能 AI 助手！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/ncxJMR0S2_ZeLcyzwADBXA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 折叠技巧 代码折叠 快捷键 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code 这个骚操作，玩的真的 6！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/30l_WyGsYeh4kphk_BoBTA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=JetBrains AI Recap Insights 主动式AI IDE插件 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              JetBrains AI 实验插件发布：Recap 和 Insights 主动式 AI 体验
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/dKkB6n_zHIgfgvbuQdyf3A" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=MacBook Neo Apple MacBook Pro Air 廉价笔记本 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              苹果也玩性价比了？MacBook Neo 只要 $599！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/ZFeoz7c3jPGU7zlASAwUkg" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Trae IDE 1.0 AI 编程 IDE Chinese startup blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code 1.112 发布：Agent 体验彻底升级！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/yBbJ2Bq7lAntczwsiNXLDg" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Qwen Code 0.12.0 Hooks 自动化 VS Code 侧边栏 MCP AI 编程 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Qwen Code 0.12.0 发布：新特性太感人了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/ZwhnQokOuQ070m8Jij07KQ" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code PostgreSQL 扩展 数据库管理 SQL AI Copilot blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              微软官宣 PostgreSQL 扩展登陆 VS Code！数据库管理 + 代码开发，一个窗口全搞定
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/W50iH1Jfgmzk6Qde74r5oA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 新特性 Autopilot Agent 调试 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code 又整新活！相当炸裂！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/IYJHGF-RBJY-7nqyUOmjWA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=JetBrains Code With Me 关停 结对编程 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              JetBrains官宣：这个知名软件又倒下了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/MfJDm7q5vwv-xDTrz0-ztg" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VSCode AI 新终端 Copilot CLI blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VSCode AI 新终端官宣了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/JdeybU5Y63P7BRF-UmgUiA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 终端 图形渲染 Kitty 协议 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code 终端新特性：终于支持图形渲染了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/n99OdincLQ11NiGPuIe0Mw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Qwen Code v0.9.0 扩展系统 LSP 支持 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Qwen Code v0.9.0 重磅发布：支持 IDEA 级别编码能力！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/ueJqjZOsj7nPlWJjRZs1hg" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Posting API测试工具 终端 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Github 狂取12k star，终端版Postman，也太炫酷了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/0frVPbENFw7Djtj1au5MSw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=GitHub CLI 扩展 命令行 工具 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              技术总监悄悄秀了一把 VS Code 神技，被我狠狠学到了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/LOVPT5eI5ISO8aFXrgK1nw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=JetBrains Junie CLI 终端智能体 AI blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              JetBrains Junie CLI ：全能终端智能体
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/Mpo6O2-sadvmK4eCRmAo1Q" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code Copilot Agent 插件 安装配置 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code 又发布了一个 Agent 新玩具！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/D0rbGGmu-Dv2AYBY5WFlCA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Claude Code loop 定时任务 AI 自动化 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Claude Code /loop：AI 定时任务新王当立！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/46kixCymqG_o6YT_aiCs7A" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 2026.1 EAP 4 新特性 Git 自动化 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              IDEA 2026.1 EAP 4 发布：新特性太丝滑了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/Rtx5Ae05dnmQPJY5IYLSHw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code Browser Agent AI 自动编程 测试调试 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code Browser Agent：AI 全自动写代码、测试、调试一条龙
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/-umeSYNf9jFkaAr3FIC7PA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Zed IDE 高效技巧 键盘流 多项目搜索 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Zed IDE 全新高效技巧：键盘流玩家的最爱
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/La0wA5GJKswec_Z0LePpAw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=JetBrains Cursor ACP 协议 AI编程 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              JetBrains IDE 与 Cursor 集成：AI编程生态的开放未来
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/UgEQTqwzpUoaKp29DFAL3A" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=VS Code 进阶指南 快捷键 工作流 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              VS Code 进阶指南：高频快捷键与高效工作流
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/G00Ee9fJx4xyg1pUtMYaUA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=GitHub Copilot NES AI 助手 长距离编辑建议 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              GitHub Copilot 长距离 NES ：AI 助手终于治好了"近视眼"
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/wTmzfBQEM6fAv7JsGd0mMQ" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Zed IDE 新玩具 清新 优雅 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Zed IDE 又扔出了一个新玩具，确实比 VS Code 清新优雅！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/s1HvaJG3n92JiX4LBYAosw" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=oxfmt oxlint 前端工具 Prettier 性能对比 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              尤雨溪官宣：前端新工具来了，比Prettier快45倍！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/mkvyfrZh9pmNelxD7_XDGQ" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Dropstone IDE AI 编程 无限上下文 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Dropstone IDE 体验：无限上下文的 AI 编程神器
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/PE72aQOOV91BD-UpuGSf8A" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Zed editor 分栏 Diff 代码审查 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Zed 推出分栏 Diff ：比 VSCode 更快、更智能的Git体验！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/7r31BRQwgifU0mwoikA-Lg" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Cursor Cloud Agent AI 编程 虚拟机 cloud computing blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Cursor官宣全新 Cloud Agent：这个有点猛了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/rQZ6-tBIpglpNzBbHLwRQA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Jetbrains VS Code Java to Kotlin 插件 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Jetbrains 联手 VS Code ：这个新插件太香了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-13</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/88sAgDouN4JRMoyk4qzv5w" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 编码体验 光标动画 编辑器更新 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              IDEA 不搞 AI 编程，却执着于编码体验，传统 IDE还有未来吗？
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-25</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/o_pl-wiF-brUC_kETknVVQ" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=IDEA 2025.3.3 发布 新特性 骚操作 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              又整新活， IDEA 2025.3.3发布：骚操作，跟不上了！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-23</div>
+          </div>
+        </div>
+      </a>
+      <!-- 强制显示最新文章 -->
+      <a href="https://mp.weixin.qq.com/s/78lvgpm146mjQFSpTYKBaA" target="_blank" style="display: block; text-decoration: none;">
+        <div class="card">
+          <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Cursor 2.5 AI 插件 新功能 blog post cover technology theme&image_size=landscape_16_9" alt="">
+          <div class="card-body">
+            <div class="card-title">
+              Cursor 2.5 又扔出了一个 AI 新玩具！
+              <button class="copy-btn" onclick="copyTitle(event, this)">复制</button>
+            </div>
+            <div class="date">2026-04-24</div>
+          </div>
+        </div>
+      </a>
       <!-- 强制显示最新文章 -->
       <a href="https://mp.weixin.qq.com/s/Vq67lNlI16G88HK-lXcdoA" target="_blank" style="display: block; text-decoration: none;">
         <div class="card">
@@ -4331,7 +5051,7 @@
       </a>
 
       {{ range sort .Site.RegularPages "Date" "desc" }}
-      {{ if and .Params.external_link (ne .Params.external_link "https://mp.weixin.qq.com/s/zqOs7KyJ1F-SUJ7o6zjoSw") (ne .Params.external_link "https://mp.weixin.qq.com/s/kpo7MNbzpOgjFBA78pVCwQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/mrXAqucEOVWgv9pxoKEpdw") (ne .Params.external_link "https://mp.weixin.qq.com/s/-NodKO4GO92lgcKUbKx73A") (ne .Params.external_link "https://mp.weixin.qq.com/s/Dc5PCkDYarVz7OL34ibuYA") (ne .Params.external_link "https://mp.weixin.qq.com/s/0vjvuqu7RXILCpovD11UaQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/gxpK5fHGDXWNVsKcvnJ_ew") (ne .Params.external_link "https://mp.weixin.qq.com/s/JY9VhDMKvLpg4vyYZgx2Sg") (ne .Params.external_link "https://mp.weixin.qq.com/s/u_i3SsZ3yXS9aafVfn5i8Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/oILjfMAZIvUD16pngfZ2bg") (ne .Params.external_link "https://mp.weixin.qq.com/s/1TkASG830N9KACiIhruVxg") (ne .Params.external_link "https://mp.weixin.qq.com/s/spWW3HUFxLJ12kupSLcKUw") (ne .Params.external_link "https://mp.weixin.qq.com/s/LY8-3jZGgZQeTmKND5eusQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/iJwS6hKtGm8vb63fxZCtFA") (ne .Params.external_link "https://mp.weixin.qq.com/s/WXXddbPZWYpaiOpBzw9FUA") (ne .Params.external_link "https://mp.weixin.qq.com/s/Pg1dbnumpr1fe7mNClh-mA") (ne .Params.external_link "https://mp.weixin.qq.com/s/qps9BrfRrTKhADPbQ_gujg") (ne .Params.external_link "https://mp.weixin.qq.com/s/ygO9C_VJa8q39XyXOnwSZg") (ne .Params.external_link "https://mp.weixin.qq.com/s/BuCvuR122tWJvlAp3tn72g") (ne .Params.external_link "https://mp.weixin.qq.com/s/5RbQkgPPtpKC_CQzpRgInA") (ne .Params.external_link "https://mp.weixin.qq.com/s/PqWB2VB1HLJXdAC_mwGvMA") (ne .Params.external_link "https://mp.weixin.qq.com/s/OinLK5dYRz-dP0GfDUUM9w") (ne .Params.external_link "https://mp.weixin.qq.com/s/q9Dh5ez9hWYM6MZDUtKjpQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/ExMoppmBATsdiv9ym-r8MQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/DO956EcAU4Wo_Npufu0-BA") (ne .Params.external_link "https://mp.weixin.qq.com/s/6-teL2KYeeH8y2Lsx7eP8g") (ne .Params.external_link "https://mp.weixin.qq.com/s/MHdlhLfni6Hkb4jUpIS3hg") (ne .Params.external_link "https://mp.weixin.qq.com/s/DDSyRIbliwvsLBCDQbTkHg") (ne .Params.external_link "https://mp.weixin.qq.com/s/M9lfpMsmC44y2rR8MGbb4Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/zizf1nawUIUmrlMEB9-QlA") (ne .Params.external_link "https://mp.weixin.qq.com/s/CE37J3GTmpIX7K6fdq1UKA") (ne .Params.external_link "https://mp.weixin.qq.com/s/LjSTmodotdmN5i7b34ZmhA") (ne .Params.external_link "https://mp.weixin.qq.com/s/KM8g6AzQiD62sgC73vI8Mg") (ne .Params.external_link "https://mp.weixin.qq.com/s/uhUm4Y9WKtVecrfAP8WiHQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/tjwlXRc-DkRqzDNgmX5JBw") (ne .Params.external_link "https://mp.weixin.qq.com/s/4xf0XVEWbMXmqvt8y6cEIw") (ne .Params.external_link "https://mp.weixin.qq.com/s/_DbcO_ds3wNDe6i5HFNERA") (ne .Params.external_link "https://mp.weixin.qq.com/s/DfZztFmFfwUhu-CWqfNgzQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/exHmZx9B-GfNzWZTwzUxig") (ne .Params.external_link "https://mp.weixin.qq.com/s/-1Bm9AJXz-irF3iijFyk9Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/_WoUg-ek-7WAgxgRFJLtnw") (ne .Params.external_link "https://mp.weixin.qq.com/s/94Be3JklFr_tkwLSQgIOrw") (ne .Params.external_link "https://mp.weixin.qq.com/s/YxWzWPOrF6sC-ccuur88mg") (ne .Params.external_link "https://mp.weixin.qq.com/s/RMxRX1cccJ09Zlk4GonePQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/tzpDi0EPx6r-9zjYU1DvUg") (ne .Params.external_link "https://mp.weixin.qq.com/s/jiYp5RynR5JYX6r3a_6srA") (ne .Params.external_link "https://mp.weixin.qq.com/s/YDlEFCSMkQLycM9h3erDfw") (ne .Params.external_link "https://mp.weixin.qq.com/s/_BAHRT8epnezwcGzwVb-bQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/YFxLyuWKDJSwDZIhOeuH6g") (ne .Params.external_link "https://mp.weixin.qq.com/s/E2H1ooObxUzqqGLkvnyCsQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/zRQM_PD6R0o4JO6TVN002w") (ne .Params.external_link "https://mp.weixin.qq.com/s/_KKZ47xwUrWlKTurhqM3Pg") (ne .Params.external_link "https://mp.weixin.qq.com/s/rBOQdK1ATPMGsMyV6y7ZHQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/4nKetavx29Gg5YQe-IfqVg") (ne .Params.external_link "https://mp.weixin.qq.com/s/IoI4g25uJV0gU_w2FHgm2w") (ne .Params.external_link "https://mp.weixin.qq.com/s/czntB4o2RkWuxiJPrd88wQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/gnk1Q8heaJboG1jeTuYJ5Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/PWsPEL8JynOBGheNvZz_6Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/xLadio_vyLT5njbTnC1KMg") (ne .Params.external_link "https://mp.weixin.qq.com/s/Qn-XVwU7uhwBw5kFuEmjnw") (ne .Params.external_link "https://mp.weixin.qq.com/s/XVLL7aeOsm7ngyrHLvuPpw") (ne .Params.external_link "https://mp.weixin.qq.com/s/r1NIbJhLHXnQzC4DAcAGwA") (ne .Params.external_link "https://mp.weixin.qq.com/s/L4hwy1Wkao1pYmck5aszYw") (ne .Params.external_link "https://mp.weixin.qq.com/s/cMXJa6TlKa4a3S74NPTLnQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/T1pzRjBnvTy8DZcsPLolEA") (ne .Params.external_link "https://mp.weixin.qq.com/s/uYQB8p6kcQ9LheU-HpTJEQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/-uxk5rep5cWWUTRmnpQGNA") (ne .Params.external_link "https://mp.weixin.qq.com/s/3bmYIFyvrtqqIMCblm77Yg") (ne .Params.external_link "https://mp.weixin.qq.com/s/D7Lv8Er-oucR2ef73b6WmA") (ne .Params.external_link "https://mp.weixin.qq.com/s/OtlKG6q6DSiGsF2QU3SJaQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/U47kUk6QWENsYaEbJVH4-Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/JmxIHpTFO5w7SLr6iKGlUQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/sd1hIhEHCHusDfVNjTdE1Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/70EkDV4DHfjWdSpIXpDNew") (ne .Params.external_link "https://mp.weixin.qq.com/s/iCl14YC34PqdwP08-akFlQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/k9sFITDDyU9GW7kUrBu7Gg") (ne .Params.external_link "https://mp.weixin.qq.com/s/itECzKwC44g4zk-6AK2mkA") (ne .Params.external_link "https://mp.weixin.qq.com/s/JIeb2jyQxe5c2eUm706ZeQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/_92m_y5go6ZixmRs6VUJ2A") (ne .Params.external_link "https://mp.weixin.qq.com/s/a6Q2UsHs2HRklNtlp322rg") (ne .Params.external_link "https://mp.weixin.qq.com/s/8QHzfzeANACzzLClSSSDNQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/0-uIilQt9VHvaH7QW9cCmw") (ne .Params.external_link "https://mp.weixin.qq.com/s/Fa6obC5ZpJdEwM5m71rIkw") (ne .Params.external_link "https://mp.weixin.qq.com/s/VTykKw6R6zxmAvxu327rlw") (ne .Params.external_link "https://mp.weixin.qq.com/s/ABePZHj9SniCQV8M-FUZCQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/-qHTR2CmBy-0f3wI00xXbw") (ne .Params.external_link "https://mp.weixin.qq.com/s/l07_Q1vrvr0uIXbtca3CYA") (ne .Params.external_link "https://mp.weixin.qq.com/s/E3s-9Q7VA-_JrojfWgROrQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/cAVc5cEK4mtBcB7aXlhiJQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/AQpV_Zx2RHI_gnzVyzAalQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/zAvzYQgUKatm1T1gu8jMZQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/_rJ-UCvtER3NjMgXEyIECw") (ne .Params.external_link "https://mp.weixin.qq.com/s/F_vHsE9hNMlP3FzBg7eYAg") (ne .Params.external_link "https://mp.weixin.qq.com/s/XNJtAuQwL1c63NoLCXeX9Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/UYurlXgXZKO_v-gMoo7ryQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/CRZe0Upq4WMvOCtvHg7uxA") (ne .Params.external_link "https://mp.weixin.qq.com/s/oojmGcMpswjY1ecbcTCalA") (ne .Params.external_link "https://mp.weixin.qq.com/s/W9n5-eISPV27WzhBdtrX7Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/Bi8MCHgrrb9ccQ609IsL9Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/hyzzYZC7gfy7EIPyv8vUAw") (ne .Params.external_link "https://mp.weixin.qq.com/s/9gw4zfV8Q6mKsnW6Ynx7dQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/Qn1aHRK8-GaEatoYEqj4rg") (ne .Params.external_link "https://mp.weixin.qq.com/s/cTlaLrk8wUk6OpT-rROPSg") (ne .Params.external_link "https://mp.weixin.qq.com/s/bPL3vViIlqla9dvRG214hA") (ne .Params.external_link "https://mp.weixin.qq.com/s/S7N9KAkR-p0HAGXtqPxg_A") (ne .Params.external_link "https://mp.weixin.qq.com/s/OOTPjSyFpPKKcOGPKNQL-g") (ne .Params.external_link "https://mp.weixin.qq.com/s/_3Bg8dHo3HpEqrJ7MUaFCw") (ne .Params.external_link "https://mp.weixin.qq.com/s/sINSB0SaKC9s95VCdfdKiA") (ne .Params.external_link "https://mp.weixin.qq.com/s/0mOpOB8t820x26WVQkecyQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/K3NKAUiVw8XV33FkGhSRoA") (ne .Params.external_link "https://mp.weixin.qq.com/s/Csst9VMkRdwYdiC72-PfZQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/Jumv2GA5UqQapy4CjfE0pA") (ne .Params.external_link "https://mp.weixin.qq.com/s/a33HOYxppOSyQlxmIEzW3A") (ne .Params.external_link "https://mp.weixin.qq.com/s/sd3ok7devhNxqdsmX0829g") (ne .Params.external_link "https://mp.weixin.qq.com/s/oF7vF17RmxZ_ck6Ybsd-3Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/UFVP6gv5bHLiSYkIs5smFg") (ne .Params.external_link "https://mp.weixin.qq.com/s/NRl6j2abtco3Q4-7w7XEAQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/L3N2swupf6YWfq-VyrdT4A") (ne .Params.external_link "https://mp.weixin.qq.com/s/BsYn6AoBrtCorE5jgdu6hQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/14_ZkzIpzfdKXbGFI5NJlQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/aCBsTeM5wJPDi7kY9yNPhw") (ne .Params.external_link "https://mp.weixin.qq.com/s/oVqN7y_RlldkX4EKhKXm0A") (ne .Params.external_link "https://mp.weixin.qq.com/s/sYonHLqlczItGg6c_iMzCw") (ne .Params.external_link "https://mp.weixin.qq.com/s/qhXR_ldXREvqIfl1tB7qbg") (ne .Params.external_link "https://mp.weixin.qq.com/s/XcfWx_36G0niTrC-LXAVGA") (ne .Params.external_link "https://mp.weixin.qq.com/s/a7QcZondEXarlk8oVBFItA") (ne .Params.external_link "https://mp.weixin.qq.com/s/another-link-for-vscode-1.92") (ne .Params.external_link "https://mp.weixin.qq.com/s/t-PoKE44_uTqxuXuicZyLg") (ne .Params.external_link "https://mp.weixin.qq.com/s/rJswob699VRx8oiWqyhqCQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/AzP_zEmfwYXDgAzkLAhEvA") (ne .Params.external_link "https://mp.weixin.qq.com/s/kPOEEuJMh7EVFRi9fMR84g") (ne .Params.external_link "https://mp.weixin.qq.com/s/2-w5T_QPgZQkC5W3snk8zQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/ztQRybgi33Jruj2FwuOiQA") (ne .Params.external_link "https://mp.weixin.qq.com/s/Bx_A6PnXInPFJkvdAxezUw") (ne .Params.external_link "https://mp.weixin.qq.com/s/TiDpAoJdeTvtsPPq0W_-8Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/mjGgBcMMWzQeSX2m643jBA") (ne .Params.external_link "https://mp.weixin.qq.com/s/_o397CRMgKDLu_F0eF8GSw") (ne .Params.external_link "https://mp.weixin.qq.com/s/jqJWshTwtr1ARMEMGjfPgg") (ne .Params.external_link "https://mp.weixin.qq.com/s/lBXSM7fndUDPh-DRWS8LXw") (ne .Params.external_link "https://mp.weixin.qq.com/s/NmTaLkVRIy5ZDTz2pUREPA") (ne .Params.external_link "https://mp.weixin.qq.com/s/0vXEAaKl-nijrosYO1bbwg") (ne .Params.external_link "https://mp.weixin.qq.com/s/VfigLbgsr8B_mNZFhbkdgQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/sy1lFRK3Bg9C5JLKSyOwjg") (ne .Params.external_link "https://mp.weixin.qq.com/s/lFkNyihwglJ2KhxuOOK8Lw") (ne .Params.external_link "https://mp.weixin.qq.com/s/r6ESCctryRjtNBBpOqgmwQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/u3JWvz3WjUGoPn06dI3_lg") (ne .Params.external_link "https://mp.weixin.qq.com/s/ZlytMRozCZaEIuB_ZezZSg") (ne .Params.external_link "https://mp.weixin.qq.com/s/zVIj-IcsaUT-RXNLVG1KHQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/cAnecr2cX9UFIe1D7c2QlA") (ne .Params.external_link "https://mp.weixin.qq.com/s/mYol5rUS0XYcsDmUl4b6XA") (ne .Params.external_link "https://mp.weixin.qq.com/s/2r91GKr2I3zSIWDpb7f2vw") (ne .Params.external_link "https://mp.weixin.qq.com/s/9LI9BC0Xtd6ud0wBbCTArg") (ne .Params.external_link "https://mp.weixin.qq.com/s/rfdDLnNo8TjVeM0zcHLwRg") (ne .Params.external_link "https://mp.weixin.qq.com/s/0wlnOWOk1DGd0UNavBGtmA") (ne .Params.external_link "https://mp.weixin.qq.com/s/KWyMDAve-iCAhh4mbMp4YA") (ne .Params.external_link "https://mp.weixin.qq.com/s/AJKMWfNXS7_k_jffCv-Ntw") (ne .Params.external_link "https://mp.weixin.qq.com/s/CmneKg_jxXPLiuBh-Ty-JA") (ne .Params.external_link "https://mp.weixin.qq.com/s/-vFh_XoDPMM1Xj4Bq7uAHA") (ne .Params.external_link "https://mp.weixin.qq.com/s/Wmo3jZV_hw2QchYJR5FixA") (ne .Params.external_link "https://mp.weixin.qq.com/s/5jka2inEihAcHV8maEC39w") (ne .Params.external_link "https://mp.weixin.qq.com/s/ia-qj9CWjyYjp7gXd6Al-Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/cTIqL5AN-gOIA2j_kkA4Yg") (ne .Params.external_link "https://mp.weixin.qq.com/s/KCha5jWGgR0SH1ISpfiTwQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/JiLxkCX8mk8JLE0f8od-gw") (ne .Params.external_link "https://mp.weixin.qq.com/s/AnatYH5OoWx2YITkT5aUBQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/XZqKbaovJ0G8dUxgpj87Nw") (ne .Params.external_link "https://mp.weixin.qq.com/s/ksruPZaTfJEKPFgREpDeyg") (ne .Params.external_link "https://mp.weixin.qq.com/s/E6LsbZ3n4EUfsPko2TDVgQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/49dgxdU2zKCF1gp6Eb3kxA") (ne .Params.external_link "https://mp.weixin.qq.com/s/y10pCfrWo9BPk_3s2C-ABA") (ne .Params.external_link "https://mp.weixin.qq.com/s/VElFblS-rcM1K9NfcfH7xg") (ne .Params.external_link "https://mp.weixin.qq.com/s/lw-sJIyo61wF1f4PzXCynA") (ne .Params.external_link "https://mp.weixin.qq.com/s/-IadiWU9Zl_Al3LxVLLLBQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/KDg60TEAQFbT67WCCy-XiA") (ne .Params.external_link "https://mp.weixin.qq.com/s/6JdEuxk0fFyhX3-zqjyCCA") (ne .Params.external_link "https://mp.weixin.qq.com/s/valyV5GE9f0BGj__eFT3gA") (ne .Params.external_link "https://mp.weixin.qq.com/s/uZaZBEpC805TwnJnKAdp-w") (ne .Params.external_link "https://mp.weixin.qq.com/s/kpo7MNbzpOgjFBA78pVCwQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/zqOs7KyJ1F-SUJ7o6zjoSw") (ne .Params.external_link "https://mp.weixin.qq.com/s/itroQVtoHTX6JfZH1ok4Gg") (ne .Params.external_link "https://mp.weixin.qq.com/s/mrXAqucEOVWgv9pxoKEpdw") (ne .Params.external_link "https://mp.weixin.qq.com/s/-NodKO4GO92lgcKUbKx73A") (ne .Params.external_link "https://mp.weixin.qq.com/s/DUvOEFZL7o7vBwK5RvfUvg") (ne .Params.external_link "https://mp.weixin.qq.com/s/XLc1ojsdbqf44_CWA98lbQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/wA8FjXB-HwDDYTHOBVnvaQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/kwHVIAZJW4BGv-eZvpLF2w") (ne .Params.external_link "https://mp.weixin.qq.com/s/luHGmPmF8GtvWFOOmurZ8A") (ne .Params.external_link "https://mp.weixin.qq.com/s/rr402nZJhc_edM5z_Ua0uw") (ne .Params.external_link "https://mp.weixin.qq.com/s/N9smF1ONHveCvrrGSaRMow") (ne .Params.external_link "https://mp.weixin.qq.com/s/kbHk_E1Gjqp3Ingvaf_2pA") (ne .Params.external_link "https://mp.weixin.qq.com/s/mdFeAxMIqSo1q1PaDITs_g") (ne .Params.external_link "https://mp.weixin.qq.com/s/vGUL0W_TUOJJT11VP3c9qA") (ne .Params.external_link "https://mp.weixin.qq.com/s/GyuwhkRiY_PLtIWB-IHcFw") (ne .Params.external_link "https://mp.weixin.qq.com/s/VuqVF32lclOZE7RPELpnlQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/dIfveOFBnt8XbEXNyD56yw") (ne .Params.external_link "https://mp.weixin.qq.com/s/r5eXJSBEjt7ZMxvvN4C55g") (ne .Params.external_link "https://mp.weixin.qq.com/s/PA1-Ai4JboiEOM1OXS6PRw") (ne .Params.external_link "https://mp.weixin.qq.com/s/uly46BTfpM0vPtfokmEZzA") (ne .Params.external_link "https://mp.weixin.qq.com/s/tq5kE4fXtV6KLNFCyq6VgA") (ne .Params.external_link "https://mp.weixin.qq.com/s/Sc09B_Bs7NfQyxhWLAXwuQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/IKDMLdYXtifB9uaSICbpug") (ne .Params.external_link "https://mp.weixin.qq.com/s/tKnfQ4Q3OOt4N0LH449vFw") (ne .Params.external_link "https://mp.weixin.qq.com/s/pS7tY6LHu5_9XBX7eOHLjg") (ne .Params.external_link "https://mp.weixin.qq.com/s/CmLLAPPU0hfIymjonLdcxw") (ne .Params.external_link "https://mp.weixin.qq.com/s/fMZ0jQ-czqDyTqtuKKdTuw") (ne .Params.external_link "https://mp.weixin.qq.com/s/F7wn-FsyjmJCYsZbynqzeA") (ne .Params.external_link "https://mp.weixin.qq.com/s/6T2kBPWtGMXJzB-eyH1tDg") (ne .Params.external_link "https://mp.weixin.qq.com/s/gZsPG957lWkCKClPf9I6sg") (ne .Params.external_link "https://mp.weixin.qq.com/s/yhNmZaHIoe6IRN5qWVIqPQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/z0Ep6M1XfBl7vJ4DV7lqiw") (ne .Params.external_link "https://mp.weixin.qq.com/s/VPuzqZADirGC1MM5r6apTg") (ne .Params.external_link "https://mp.weixin.qq.com/s/TzCze4ioaRIoLM6Rkvbi8A") (ne .Params.external_link "https://mp.weixin.qq.com/s/ACWkAkZJoAwRyXm-ozQAyA") (ne .Params.external_link "https://mp.weixin.qq.com/s/ZCYA_yTFHoFG7qOSKYXtyw") (ne .Params.external_link "https://mp.weixin.qq.com/s/VN3Qt-gjAYO3nWNB98R5nw") (ne .Params.external_link "https://mp.weixin.qq.com/s/RS4ubuZ1e2RzYcroAiaeqw") (ne .Params.external_link "https://mp.weixin.qq.com/s/VYBzHSoeQGSf3t3gxzcpmg") (ne .Params.external_link "https://mp.weixin.qq.com/s/ndoX3ZHsqnYD1XbQrjZOTA") (ne .Params.external_link "https://mp.weixin.qq.com/s/eLbqp59VFk36BpxMqi6-EQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/zooahQ02RYBt0drr4xv3sA") (ne .Params.external_link "https://mp.weixin.qq.com/s/E2DxDQ2MvMys_Lu_MXEZmw") (ne .Params.external_link "https://mp.weixin.qq.com/s/FS-7TdT3wApIDPFjZH9IuA") (ne .Params.external_link "https://mp.weixin.qq.com/s/1KvXj5UtssifbVWiIONOAA") (ne .Params.external_link "https://mp.weixin.qq.com/s/UkwFMipdxqUbI8QSVigPBg") (ne .Params.external_link "https://mp.weixin.qq.com/s/Vq67lNlI16G88HK-lXcdoA") }}
+      {{ if and .Params.external_link (ne .Params.external_link "https://mp.weixin.qq.com/s/6n7xa2bZQq7nxjp8CsOmPQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/9EsrFLs-fO6xUidw_Q4HgQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/hvlIGnEhBly0OoJv0Wix8g") (ne .Params.external_link "https://mp.weixin.qq.com/s/HwebVIY41bcjPOXkoVtM8Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/rAjY8sbUF9_C0KyfPTgGFA") (ne .Params.external_link "https://mp.weixin.qq.com/s/qfW5Ng4pxahmPHhwKYy1qA") (ne .Params.external_link "https://mp.weixin.qq.com/s/TkK0yyzOLJzCk3lzBcmc4Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/MCP1JtdBTL2Kmn5vcfTB0w") (ne .Params.external_link "https://mp.weixin.qq.com/s/StW9iq7laf1rlXo9a-ORsg") (ne .Params.external_link "https://mp.weixin.qq.com/s/wZjTUvwtCw1Tea0N_YqsFQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/RzqY-D8qRHGJAx9PJTOwhg") (ne .Params.external_link "https://mp.weixin.qq.com/s/ncxJMR0S2_ZeLcyzwADBXA") (ne .Params.external_link "https://mp.weixin.qq.com/s/30l_WyGsYeh4kphk_BoBTA") (ne .Params.external_link "https://mp.weixin.qq.com/s/dKkB6n_zHIgfgvbuQdyf3A") (ne .Params.external_link "https://mp.weixin.qq.com/s/ZFeoz7c3jPGU7zlASAwUkg") (ne .Params.external_link "https://mp.weixin.qq.com/s/yBbJ2Bq7lAntczwsiNXLDg") (ne .Params.external_link "https://mp.weixin.qq.com/s/ZwhnQokOuQ070m8Jij07KQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/W50iH1Jfgmzk6Qde74r5oA") (ne .Params.external_link "https://mp.weixin.qq.com/s/IYJHGF-RBJY-7nqyUOmjWA") (ne .Params.external_link "https://mp.weixin.qq.com/s/MfJDm7q5vwv-xDTrz0-ztg") (ne .Params.external_link "https://mp.weixin.qq.com/s/0frVPbENFw7Djtj1au5MSw") (ne .Params.external_link "https://mp.weixin.qq.com/s/n99OdincLQ11NiGPuIe0Mw") (ne .Params.external_link "https://mp.weixin.qq.com/s/ueJqjZOsj7nPlWJjRZs1hg") (ne .Params.external_link "https://mp.weixin.qq.com/s/LOVPT5eI5ISO8aFXrgK1nw") (ne .Params.external_link "https://mp.weixin.qq.com/s/Mpo6O2-sadvmK4eCRmAo1Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/D0rbGGmu-Dv2AYBY5WFlCA") (ne .Params.external_link "https://mp.weixin.qq.com/s/46kixCymqG_o6YT_aiCs7A") (ne .Params.external_link "https://mp.weixin.qq.com/s/Rtx5Ae05dnmQPJY5IYLSHw") (ne .Params.external_link "https://mp.weixin.qq.com/s/-umeSYNf9jFkaAr3FIC7PA") (ne .Params.external_link "https://mp.weixin.qq.com/s/La0wA5GJKswec_Z0LePpAw") (ne .Params.external_link "https://mp.weixin.qq.com/s/UgEQTqwzpUoaKp29DFAL3A") (ne .Params.external_link "https://mp.weixin.qq.com/s/G00Ee9fJx4xyg1pUtMYaUA") (ne .Params.external_link "https://mp.weixin.qq.com/s/wTmzfBQEM6fAv7JsGd0mMQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/s1HvaJG3n92JiX4LBYAosw") (ne .Params.external_link "https://mp.weixin.qq.com/s/mkvyfrZh9pmNelxD7_XDGQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/PE72aQOOV91BD-UpuGSf8A") (ne .Params.external_link "https://mp.weixin.qq.com/s/7r31BRQwgifU0mwoikA-Lg") (ne .Params.external_link "https://mp.weixin.qq.com/s/f74PmMlt9lMLHejB-p3_gg") (ne .Params.external_link "https://mp.weixin.qq.com/s/rQZ6-tBIpglpNzBbHLwRQA") (ne .Params.external_link "https://mp.weixin.qq.com/s/88sAgDouN4JRMoyk4qzv5w") (ne .Params.external_link "https://mp.weixin.qq.com/s/78lvgpm146mjQFSpTYKBaA") (ne .Params.external_link "https://mp.weixin.qq.com/s/o_pl-wiF-brUC_kETknVVQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/Vq67lNlI16G88HK-lXcdoA") (ne .Params.external_link "https://mp.weixin.qq.com/s/UkwFMipdxqUbI8QSVigPBg") (ne .Params.external_link "https://mp.weixin.qq.com/s/mrXAqucEOVWgv9pxoKEpdw") (ne .Params.external_link "https://mp.weixin.qq.com/s/-NodKO4GO92lgcKUbKx73A") (ne .Params.external_link "https://mp.weixin.qq.com/s/Dc5PCkDYarVz7OL34ibuYA") (ne .Params.external_link "https://mp.weixin.qq.com/s/0vjvuqu7RXILCpovD11UaQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/gxpK5fHGDXWNVsKcvnJ_ew") (ne .Params.external_link "https://mp.weixin.qq.com/s/JY9VhDMKvLpg4vyYZgx2Sg") (ne .Params.external_link "https://mp.weixin.qq.com/s/u_i3SsZ3yXS9aafVfn5i8Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/oILjfMAZIvUD16pngfZ2bg") (ne .Params.external_link "https://mp.weixin.qq.com/s/1TkASG830N9KACiIhruVxg") (ne .Params.external_link "https://mp.weixin.qq.com/s/spWW3HUFxLJ12kupSLcKUw") (ne .Params.external_link "https://mp.weixin.qq.com/s/LY8-3jZGgZQeTmKND5eusQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/iJwS6hKtGm8vb63fxZCtFA") (ne .Params.external_link "https://mp.weixin.qq.com/s/WXXddbPZWYpaiOpBzw9FUA") (ne .Params.external_link "https://mp.weixin.qq.com/s/Pg1dbnumpr1fe7mNClh-mA") (ne .Params.external_link "https://mp.weixin.qq.com/s/qps9BrfRrTKhADPbQ_gujg") (ne .Params.external_link "https://mp.weixin.qq.com/s/ygO9C_VJa8q39XyXOnwSZg") (ne .Params.external_link "https://mp.weixin.qq.com/s/BuCvuR122tWJvlAp3tn72g") (ne .Params.external_link "https://mp.weixin.qq.com/s/5RbQkgPPtpKC_CQzpRgInA") (ne .Params.external_link "https://mp.weixin.qq.com/s/PqWB2VB1HLJXdAC_mwGvMA") (ne .Params.external_link "https://mp.weixin.qq.com/s/OinLK5dYRz-dP0GfDUUM9w") (ne .Params.external_link "https://mp.weixin.qq.com/s/q9Dh5ez9hWYM6MZDUtKjpQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/ExMoppmBATsdiv9ym-r8MQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/DO956EcAU4Wo_Npufu0-BA") (ne .Params.external_link "https://mp.weixin.qq.com/s/6-teL2KYeeH8y2Lsx7eP8g") (ne .Params.external_link "https://mp.weixin.qq.com/s/MHdlhLfni6Hkb4jUpIS3hg") (ne .Params.external_link "https://mp.weixin.qq.com/s/DDSyRIbliwvsLBCDQbTkHg") (ne .Params.external_link "https://mp.weixin.qq.com/s/M9lfpMsmC44y2rR8MGbb4Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/zizf1nawUIUmrlMEB9-QlA") (ne .Params.external_link "https://mp.weixin.qq.com/s/CE37J3GTmpIX7K6fdq1UKA") (ne .Params.external_link "https://mp.weixin.qq.com/s/LjSTmodotdmN5i7b34ZmhA") (ne .Params.external_link "https://mp.weixin.qq.com/s/KM8g6AzQiD62sgC73vI8Mg") (ne .Params.external_link "https://mp.weixin.qq.com/s/uhUm4Y9WKtVecrfAP8WiHQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/tjwlXRc-DkRqzDNgmX5JBw") (ne .Params.external_link "https://mp.weixin.qq.com/s/4xf0XVEWbMXmqvt8y6cEIw") (ne .Params.external_link "https://mp.weixin.qq.com/s/_DbcO_ds3wNDe6i5HFNERA") (ne .Params.external_link "https://mp.weixin.qq.com/s/DfZztFmFfwUhu-CWqfNgzQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/exHmZx9B-GfNzWZTwzUxig") (ne .Params.external_link "https://mp.weixin.qq.com/s/-1Bm9AJXz-irF3iijFyk9Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/_WoUg-ek-7WAgxgRFJLtnw") (ne .Params.external_link "https://mp.weixin.qq.com/s/94Be3JklFr_tkwLSQgIOrw") (ne .Params.external_link "https://mp.weixin.qq.com/s/YxWzWPOrF6sC-ccuur88mg") (ne .Params.external_link "https://mp.weixin.qq.com/s/RMxRX1cccJ09Zlk4GonePQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/tzpDi0EPx6r-9zjYU1DvUg") (ne .Params.external_link "https://mp.weixin.qq.com/s/jiYp5RynR5JYX6r3a_6srA") (ne .Params.external_link "https://mp.weixin.qq.com/s/YDlEFCSMkQLycM9h3erDfw") (ne .Params.external_link "https://mp.weixin.qq.com/s/_BAHRT8epnezwcGzwVb-bQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/YFxLyuWKDJSwDZIhOeuH6g") (ne .Params.external_link "https://mp.weixin.qq.com/s/E2H1ooObxUzqqGLkvnyCsQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/zRQM_PD6R0o4JO6TVN002w") (ne .Params.external_link "https://mp.weixin.qq.com/s/_KKZ47xwUrWlKTurhqM3Pg") (ne .Params.external_link "https://mp.weixin.qq.com/s/rBOQdK1ATPMGsMyV6y7ZHQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/4nKetavx29Gg5YQe-IfqVg") (ne .Params.external_link "https://mp.weixin.qq.com/s/IoI4g25uJV0gU_w2FHgm2w") (ne .Params.external_link "https://mp.weixin.qq.com/s/czntB4o2RkWuxiJPrd88wQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/gnk1Q8heaJboG1jeTuYJ5Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/PWsPEL8JynOBGheNvZz_6Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/xLadio_vyLT5njbTnC1KMg") (ne .Params.external_link "https://mp.weixin.qq.com/s/Qn-XVwU7uhwBw5kFuEmjnw") (ne .Params.external_link "https://mp.weixin.qq.com/s/XVLL7aeOsm7ngyrHLvuPpw") (ne .Params.external_link "https://mp.weixin.qq.com/s/r1NIbJhLHXnQzC4DAcAGwA") (ne .Params.external_link "https://mp.weixin.qq.com/s/L4hwy1Wkao1pYmck5aszYw") (ne .Params.external_link "https://mp.weixin.qq.com/s/cMXJa6TlKa4a3S74NPTLnQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/T1pzRjBnvTy8DZcsPLolEA") (ne .Params.external_link "https://mp.weixin.qq.com/s/uYQB8p6kcQ9LheU-HpTJEQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/-uxk5rep5cWWUTRmnpQGNA") (ne .Params.external_link "https://mp.weixin.qq.com/s/3bmYIFyvrtqqIMCblm77Yg") (ne .Params.external_link "https://mp.weixin.qq.com/s/D7Lv8Er-oucR2ef73b6WmA") (ne .Params.external_link "https://mp.weixin.qq.com/s/OtlKG6q6DSiGsF2QU3SJaQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/U47kUk6QWENsYaEbJVH4-Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/JmxIHpTFO5w7SLr6iKGlUQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/sd1hIhEHCHusDfVNjTdE1Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/70EkDV4DHfjWdSpIXpDNew") (ne .Params.external_link "https://mp.weixin.qq.com/s/iCl14YC34PqdwP08-akFlQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/k9sFITDDyU9GW7kUrBu7Gg") (ne .Params.external_link "https://mp.weixin.qq.com/s/itECzKwC44g4zk-6AK2mkA") (ne .Params.external_link "https://mp.weixin.qq.com/s/JIeb2jyQxe5c2eUm706ZeQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/_92m_y5go6ZixmRs6VUJ2A") (ne .Params.external_link "https://mp.weixin.qq.com/s/a6Q2UsHs2HRklNtlp322rg") (ne .Params.external_link "https://mp.weixin.qq.com/s/8QHzfzeANACzzLClSSSDNQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/0-uIilQt9VHvaH7QW9cCmw") (ne .Params.external_link "https://mp.weixin.qq.com/s/Fa6obC5ZpJdEwM5m71rIkw") (ne .Params.external_link "https://mp.weixin.qq.com/s/VTykKw6R6zxmAvxu327rlw") (ne .Params.external_link "https://mp.weixin.qq.com/s/ABePZHj9SniCQV8M-FUZCQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/-qHTR2CmBy-0f3wI00xXbw") (ne .Params.external_link "https://mp.weixin.qq.com/s/l07_Q1vrvr0uIXbtca3CYA") (ne .Params.external_link "https://mp.weixin.qq.com/s/E3s-9Q7VA-_JrojfWgROrQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/cAVc5cEK4mtBcB7aXlhiJQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/AQpV_Zx2RHI_gnzVyzAalQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/zAvzYQgUKatm1T1gu8jMZQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/_rJ-UCvtER3NjMgXEyIECw") (ne .Params.external_link "https://mp.weixin.qq.com/s/F_vHsE9hNMlP3FzBg7eYAg") (ne .Params.external_link "https://mp.weixin.qq.com/s/XNJtAuQwL1c63NoLCXeX9Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/UYurlXgXZKO_v-gMoo7ryQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/CRZe0Upq4WMvOCtvHg7uxA") (ne .Params.external_link "https://mp.weixin.qq.com/s/oojmGcMpswjY1ecbcTCalA") (ne .Params.external_link "https://mp.weixin.qq.com/s/W9n5-eISPV27WzhBdtrX7Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/Bi8MCHgrrb9ccQ609IsL9Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/hyzzYZC7gfy7EIPyv8vUAw") (ne .Params.external_link "https://mp.weixin.qq.com/s/9gw4zfV8Q6mKsnW6Ynx7dQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/Qn1aHRK8-GaEatoYEqj4rg") (ne .Params.external_link "https://mp.weixin.qq.com/s/cTlaLrk8wUk6OpT-rROPSg") (ne .Params.external_link "https://mp.weixin.qq.com/s/bPL3vViIlqla9dvRG214hA") (ne .Params.external_link "https://mp.weixin.qq.com/s/S7N9KAkR-p0HAGXtqPxg_A") (ne .Params.external_link "https://mp.weixin.qq.com/s/OOTPjSyFpPKKcOGPKNQL-g") (ne .Params.external_link "https://mp.weixin.qq.com/s/_3Bg8dHo3HpEqrJ7MUaFCw") (ne .Params.external_link "https://mp.weixin.qq.com/s/sINSB0SaKC9s95VCdfdKiA") (ne .Params.external_link "https://mp.weixin.qq.com/s/0mOpOB8t820x26WVQkecyQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/K3NKAUiVw8XV33FkGhSRoA") (ne .Params.external_link "https://mp.weixin.qq.com/s/Csst9VMkRdwYdiC72-PfZQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/Jumv2GA5UqQapy4CjfE0pA") (ne .Params.external_link "https://mp.weixin.qq.com/s/a33HOYxppOSyQlxmIEzW3A") (ne .Params.external_link "https://mp.weixin.qq.com/s/sd3ok7devhNxqdsmX0829g") (ne .Params.external_link "https://mp.weixin.qq.com/s/oF7vF17RmxZ_ck6Ybsd-3Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/UFVP6gv5bHLiSYkIs5smFg") (ne .Params.external_link "https://mp.weixin.qq.com/s/NRl6j2abtco3Q4-7w7XEAQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/L3N2swupf6YWfq-VyrdT4A") (ne .Params.external_link "https://mp.weixin.qq.com/s/BsYn6AoBrtCorE5jgdu6hQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/14_ZkzIpzfdKXbGFI5NJlQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/aCBsTeM5wJPDi7kY9yNPhw") (ne .Params.external_link "https://mp.weixin.qq.com/s/oVqN7y_RlldkX4EKhKXm0A") (ne .Params.external_link "https://mp.weixin.qq.com/s/sYonHLqlczItGg6c_iMzCw") (ne .Params.external_link "https://mp.weixin.qq.com/s/qhXR_ldXREvqIfl1tB7qbg") (ne .Params.external_link "https://mp.weixin.qq.com/s/XcfWx_36G0niTrC-LXAVGA") (ne .Params.external_link "https://mp.weixin.qq.com/s/a7QcZondEXarlk8oVBFItA") (ne .Params.external_link "https://mp.weixin.qq.com/s/another-link-for-vscode-1.92") (ne .Params.external_link "https://mp.weixin.qq.com/s/t-PoKE44_uTqxuXuicZyLg") (ne .Params.external_link "https://mp.weixin.qq.com/s/rJswob699VRx8oiWqyhqCQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/AzP_zEmfwYXDgAzkLAhEvA") (ne .Params.external_link "https://mp.weixin.qq.com/s/kPOEEuJMh7EVFRi9fMR84g") (ne .Params.external_link "https://mp.weixin.qq.com/s/2-w5T_QPgZQkC5W3snk8zQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/ztQRybgi33Jruj2FwuOiQA") (ne .Params.external_link "https://mp.weixin.qq.com/s/Bx_A6PnXInPFJkvdAxezUw") (ne .Params.external_link "https://mp.weixin.qq.com/s/TiDpAoJdeTvtsPPq0W_-8Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/mjGgBcMMWzQeSX2m643jBA") (ne .Params.external_link "https://mp.weixin.qq.com/s/_o397CRMgKDLu_F0eF8GSw") (ne .Params.external_link "https://mp.weixin.qq.com/s/jqJWshTwtr1ARMEMGjfPgg") (ne .Params.external_link "https://mp.weixin.qq.com/s/lBXSM7fndUDPh-DRWS8LXw") (ne .Params.external_link "https://mp.weixin.qq.com/s/NmTaLkVRIy5ZDTz2pUREPA") (ne .Params.external_link "https://mp.weixin.qq.com/s/0vXEAaKl-nijrosYO1bbwg") (ne .Params.external_link "https://mp.weixin.qq.com/s/VfigLbgsr8B_mNZFhbkdgQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/sy1lFRK3Bg9C5JLKSyOwjg") (ne .Params.external_link "https://mp.weixin.qq.com/s/lFkNyihwglJ2KhxuOOK8Lw") (ne .Params.external_link "https://mp.weixin.qq.com/s/r6ESCctryRjtNBBpOqgmwQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/u3JWvz3WjUGoPn06dI3_lg") (ne .Params.external_link "https://mp.weixin.qq.com/s/ZlytMRozCZaEIuB_ZezZSg") (ne .Params.external_link "https://mp.weixin.qq.com/s/zVIj-IcsaUT-RXNLVG1KHQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/cAnecr2cX9UFIe1D7c2QlA") (ne .Params.external_link "https://mp.weixin.qq.com/s/mYol5rUS0XYcsDmUl4b6XA") (ne .Params.external_link "https://mp.weixin.qq.com/s/2r91GKr2I3zSIWDpb7f2vw") (ne .Params.external_link "https://mp.weixin.qq.com/s/9LI9BC0Xtd6ud0wBbCTArg") (ne .Params.external_link "https://mp.weixin.qq.com/s/rfdDLnNo8TjVeM0zcHLwRg") (ne .Params.external_link "https://mp.weixin.qq.com/s/0wlnOWOk1DGd0UNavBGtmA") (ne .Params.external_link "https://mp.weixin.qq.com/s/KWyMDAve-iCAhh4mbMp4YA") (ne .Params.external_link "https://mp.weixin.qq.com/s/AJKMWfNXS7_k_jffCv-Ntw") (ne .Params.external_link "https://mp.weixin.qq.com/s/CmneKg_jxXPLiuBh-Ty-JA") (ne .Params.external_link "https://mp.weixin.qq.com/s/-vFh_XoDPMM1Xj4Bq7uAHA") (ne .Params.external_link "https://mp.weixin.qq.com/s/Wmo3jZV_hw2QchYJR5FixA") (ne .Params.external_link "https://mp.weixin.qq.com/s/5jka2inEihAcHV8maEC39w") (ne .Params.external_link "https://mp.weixin.qq.com/s/ia-qj9CWjyYjp7gXd6Al-Q") (ne .Params.external_link "https://mp.weixin.qq.com/s/cTIqL5AN-gOIA2j_kkA4Yg") (ne .Params.external_link "https://mp.weixin.qq.com/s/KCha5jWGgR0SH1ISpfiTwQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/JiLxkCX8mk8JLE0f8od-gw") (ne .Params.external_link "https://mp.weixin.qq.com/s/AnatYH5OoWx2YITkT5aUBQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/XZqKbaovJ0G8dUxgpj87Nw") (ne .Params.external_link "https://mp.weixin.qq.com/s/ksruPZaTfJEKPFgREpDeyg") (ne .Params.external_link "https://mp.weixin.qq.com/s/E6LsbZ3n4EUfsPko2TDVgQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/49dgxdU2zKCF1gp6Eb3kxA") (ne .Params.external_link "https://mp.weixin.qq.com/s/y10pCfrWo9BPk_3s2C-ABA") (ne .Params.external_link "https://mp.weixin.qq.com/s/VElFblS-rcM1K9NfcfH7xg") (ne .Params.external_link "https://mp.weixin.qq.com/s/lw-sJIyo61wF1f4PzXCynA") (ne .Params.external_link "https://mp.weixin.qq.com/s/-IadiWU9Zl_Al3LxVLLLBQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/KDg60TEAQFbT67WCCy-XiA") (ne .Params.external_link "https://mp.weixin.qq.com/s/6JdEuxk0fFyhX3-zqjyCCA") (ne .Params.external_link "https://mp.weixin.qq.com/s/valyV5GE9f0BGj__eFT3gA") (ne .Params.external_link "https://mp.weixin.qq.com/s/uZaZBEpC805TwnJnKAdp-w") (ne .Params.external_link "https://mp.weixin.qq.com/s/kpo7MNbzpOgjFBA78pVCwQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/zqOs7KyJ1F-SUJ7o6zjoSw") (ne .Params.external_link "https://mp.weixin.qq.com/s/itroQVtoHTX6JfZH1ok4Gg") (ne .Params.external_link "https://mp.weixin.qq.com/s/mrXAqucEOVWgv9pxoKEpdw") (ne .Params.external_link "https://mp.weixin.qq.com/s/-NodKO4GO92lgcKUbKx73A") (ne .Params.external_link "https://mp.weixin.qq.com/s/DUvOEFZL7o7vBwK5RvfUvg") (ne .Params.external_link "https://mp.weixin.qq.com/s/XLc1ojsdbqf44_CWA98lbQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/wA8FjXB-HwDDYTHOBVnvaQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/kwHVIAZJW4BGv-eZvpLF2w") (ne .Params.external_link "https://mp.weixin.qq.com/s/luHGmPmF8GtvWFOOmurZ8A") (ne .Params.external_link "https://mp.weixin.qq.com/s/rr402nZJhc_edM5z_Ua0uw") (ne .Params.external_link "https://mp.weixin.qq.com/s/N9smF1ONHveCvrrGSaRMow") (ne .Params.external_link "https://mp.weixin.qq.com/s/kbHk_E1Gjqp3Ingvaf_2pA") (ne .Params.external_link "https://mp.weixin.qq.com/s/mdFeAxMIqSo1q1PaDITs_g") (ne .Params.external_link "https://mp.weixin.qq.com/s/vGUL0W_TUOJJT11VP3c9qA") (ne .Params.external_link "https://mp.weixin.qq.com/s/GyuwhkRiY_PLtIWB-IHcFw") (ne .Params.external_link "https://mp.weixin.qq.com/s/VuqVF32lclOZE7RPELpnlQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/dIfveOFBnt8XbEXNyD56yw") (ne .Params.external_link "https://mp.weixin.qq.com/s/r5eXJSBEjt7ZMxvvN4C55g") (ne .Params.external_link "https://mp.weixin.qq.com/s/PA1-Ai4JboiEOM1OXS6PRw") (ne .Params.external_link "https://mp.weixin.qq.com/s/uly46BTfpM0vPtfokmEZzA") (ne .Params.external_link "https://mp.weixin.qq.com/s/tq5kE4fXtV6KLNFCyq6VgA") (ne .Params.external_link "https://mp.weixin.qq.com/s/Sc09B_Bs7NfQyxhWLAXwuQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/IKDMLdYXtifB9uaSICbpug") (ne .Params.external_link "https://mp.weixin.qq.com/s/tKnfQ4Q3OOt4N0LH449vFw") (ne .Params.external_link "https://mp.weixin.qq.com/s/pS7tY6LHu5_9XBX7eOHLjg") (ne .Params.external_link "https://mp.weixin.qq.com/s/CmLLAPPU0hfIymjonLdcxw") (ne .Params.external_link "https://mp.weixin.qq.com/s/fMZ0jQ-czqDyTqtuKKdTuw") (ne .Params.external_link "https://mp.weixin.qq.com/s/F7wn-FsyjmJCYsZbynqzeA") (ne .Params.external_link "https://mp.weixin.qq.com/s/6T2kBPWtGMXJzB-eyH1tDg") (ne .Params.external_link "https://mp.weixin.qq.com/s/gZsPG957lWkCKClPf9I6sg") (ne .Params.external_link "https://mp.weixin.qq.com/s/yhNmZaHIoe6IRN5qWVIqPQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/z0Ep6M1XfBl7vJ4DV7lqiw") (ne .Params.external_link "https://mp.weixin.qq.com/s/VPuzqZADirGC1MM5r6apTg") (ne .Params.external_link "https://mp.weixin.qq.com/s/TzCze4ioaRIoLM6Rkvbi8A") (ne .Params.external_link "https://mp.weixin.qq.com/s/ACWkAkZJoAwRyXm-ozQAyA") (ne .Params.external_link "https://mp.weixin.qq.com/s/ZCYA_yTFHoFG7qOSKYXtyw") (ne .Params.external_link "https://mp.weixin.qq.com/s/VN3Qt-gjAYO3nWNB98R5nw") (ne .Params.external_link "https://mp.weixin.qq.com/s/RS4ubuZ1e2RzYcroAiaeqw") (ne .Params.external_link "https://mp.weixin.qq.com/s/VYBzHSoeQGSf3t3gxzcpmg") (ne .Params.external_link "https://mp.weixin.qq.com/s/ndoX3ZHsqnYD1XbQrjZOTA") (ne .Params.external_link "https://mp.weixin.qq.com/s/eLbqp59VFk36BpxMqi6-EQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/zooahQ02RYBt0drr4xv3sA") (ne .Params.external_link "https://mp.weixin.qq.com/s/E2DxDQ2MvMys_Lu_MXEZmw") (ne .Params.external_link "https://mp.weixin.qq.com/s/FS-7TdT3wApIDPFjZH9IuA") (ne .Params.external_link "https://mp.weixin.qq.com/s/1KvXj5UtssifbVWiIONOAA") (ne .Params.external_link "https://mp.weixin.qq.com/s/UkwFMipdxqUbI8QSVigPBg") (ne .Params.external_link "https://mp.weixin.qq.com/s/Vq67lNlI16G88HK-lXcdoA") (ne .Params.external_link "https://mp.weixin.qq.com/s/o_pl-wiF-brUC_kETknVVQ") (ne .Params.external_link "https://mp.weixin.qq.com/s/78lvgpm146mjQFSpTYKBaA") }}
       <a href="{{ .Params.external_link }}" target="_blank" style="display: block; text-decoration: none;">
         <div class="card">
           <img src="{{ with .Params.cover }}{{ . }}{{ else }}/images/gohugo-default-sample-hero-image.jpg{{ end }}" alt="">
