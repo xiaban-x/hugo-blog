@@ -6,9 +6,484 @@
     <description>Recent content in Posts on My Articles</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-<<<<<<< HEAD
-    <lastBuildDate>Sun, 12 Apr 2026 20:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 19 Apr 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>VS Code 文件搜索全攻略：从「找不着北」到「秒开文件」</title>
+      <link>http://localhost:1313/posts/new-article-195/</link>
+      <pubDate>Sun, 19 Apr 2026 12:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-195/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>用 Ralph Wiggum 插件让 Claude Code 自动写完整项目</title>
+      <link>http://localhost:1313/posts/new-article-194/</link>
+      <pubDate>Sun, 19 Apr 2026 11:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-194/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Codex 来了!JetBrains IDE 现在能「自己写代码」了?</title>
+      <link>http://localhost:1313/posts/new-article-193/</link>
+      <pubDate>Sun, 19 Apr 2026 10:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-193/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Trae Skill 实战：用 AI 打造你的专属代码生成助手</title>
+      <link>http://localhost:1313/posts/new-article-191/</link>
+      <pubDate>Sat, 18 Apr 2026 10:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-191/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VS Code 必备插件：Claude Code 手把手安装使用指南</title>
+      <link>http://localhost:1313/posts/new-article-192/</link>
+      <pubDate>Sat, 18 Apr 2026 08:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-192/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>5 个真正改变工作流的 VS Code 扩展</title>
+      <link>http://localhost:1313/posts/new-article-189/</link>
+      <pubDate>Fri, 17 Apr 2026 10:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-189/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Git Worktrees &#43; Claude Code Subagents = 平行宇宙开发流</title>
+      <link>http://localhost:1313/posts/new-article-190/</link>
+      <pubDate>Fri, 17 Apr 2026 08:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-190/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cursor CLI 迎来史诗级更新！</title>
+      <link>http://localhost:1313/posts/new-article-187/</link>
+      <pubDate>Thu, 16 Apr 2026 18:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-187/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Maven 提速 3~5 倍！mvnd = Maven &#43; 守护进程，终于不用等编译了</title>
+      <link>http://localhost:1313/posts/new-article-188/</link>
+      <pubDate>Thu, 16 Apr 2026 16:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-188/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Google Antigravity官宣：彻底支持Agent Skill！</title>
+      <link>http://localhost:1313/posts/new-article-186/</link>
+      <pubDate>Wed, 15 Apr 2026 20:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-186/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Claude Code2.1.3：当 AI 编程助手开始&#34;自我整理&#34;，开发者终于能睡个好觉了</title>
+      <link>http://localhost:1313/posts/new-article-185/</link>
+      <pubDate>Wed, 15 Apr 2026 19:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-185/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Claude 最新智能体 Cowork 正式发布：让普通人都能用的 Claude Code！</title>
+      <link>http://localhost:1313/posts/new-article-184/</link>
+      <pubDate>Wed, 15 Apr 2026 18:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-184/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cursor 这几个全新开挂玩法，最后一个吹爆了！</title>
+      <link>http://localhost:1313/posts/new-article-183/</link>
+      <pubDate>Tue, 14 Apr 2026 19:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-183/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VS Code 1.107 Terminal Suggest：终端命令自动补全终于来了！</title>
+      <link>http://localhost:1313/posts/new-article-182/</link>
+      <pubDate>Tue, 14 Apr 2026 18:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-182/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>2025 年最值得升级的 6 个开发者工具：效率提升 300% 的秘密武器</title>
+      <link>http://localhost:1313/posts/new-article-181/</link>
+      <pubDate>Tue, 14 Apr 2026 17:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-181/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VS Code 1.108 携 AI Agent Skills 重磅更新：你的 Copilot 现在会「学技能」了！</title>
+      <link>http://localhost:1313/posts/new-article-180/</link>
+      <pubDate>Tue, 14 Apr 2026 16:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-180/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Vite 8 重磅发布：统一引擎 Rolldown 带来全链路提速！</title>
+      <link>http://localhost:1313/posts/new-article-179/</link>
+      <pubDate>Tue, 14 Apr 2026 15:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-179/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Claude Code 桌面版官宣：AI 编程学会「分身术」</title>
+      <link>http://localhost:1313/posts/new-article-178/</link>
+      <pubDate>Tue, 14 Apr 2026 14:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-178/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>大厂「拔网线」实录：快手也加入了「反 Cursor」队列</title>
+      <link>http://localhost:1313/posts/new-article-177/</link>
+      <pubDate>Tue, 14 Apr 2026 13:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-177/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Qwen Code v0.6.0 技能市场正式开放：你的「电子松鼠」已上岗！</title>
+      <link>http://localhost:1313/posts/new-article-176/</link>
+      <pubDate>Tue, 14 Apr 2026 12:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-176/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Qwen Code 0.5.0 正式发布：我给自己养了四个下属！</title>
+      <link>http://localhost:1313/posts/new-article-175/</link>
+      <pubDate>Tue, 14 Apr 2026 11:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-175/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>AI 编程终极心法：Claude Code 之父的 13 条实战技巧</title>
+      <link>http://localhost:1313/posts/new-article-174/</link>
+      <pubDate>Tue, 14 Apr 2026 10:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-174/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Zed IDE 6 个隐藏技巧：让效率狂飙的进阶指南</title>
+      <link>http://localhost:1313/posts/new-article-173/</link>
+      <pubDate>Tue, 14 Apr 2026 09:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-173/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>JetBrains NES 重磅发布：让你的 IDEA 学会「未卜先知」！</title>
+      <link>http://localhost:1313/posts/new-article-172/</link>
+      <pubDate>Mon, 13 Apr 2026 21:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-172/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VS Code Agent Skills 实战指南：让你的 Copilot 学会「看家本领」！</title>
+      <link>http://localhost:1313/posts/new-article-171/</link>
+      <pubDate>Mon, 13 Apr 2026 21:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-171/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Windsurf Wave 13 深度体验：AI 编程的「冲浪」新时代！</title>
+      <link>http://localhost:1313/posts/new-article-170/</link>
+      <pubDate>Mon, 13 Apr 2026 21:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-170/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>全球首个 AI 原生 IDE 来了！JetBrains AIR 正式发布</title>
+      <link>http://localhost:1313/posts/new-article-169/</link>
+      <pubDate>Mon, 13 Apr 2026 21:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-169/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>微软悄悄塞了个「时光机」进 VS Code，祖传代码终于有救了！</title>
+      <link>http://localhost:1313/posts/new-article-168/</link>
+      <pubDate>Mon, 13 Apr 2026 21:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-168/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VS Code Agent 工具完全指南：扩展 AI 能力</title>
+      <link>http://localhost:1313/posts/new-article-260/</link>
+      <pubDate>Mon, 13 Apr 2026 13:50:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-260/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>IDEA 2026.1全新调试新特性：效率必须给到夯爆了！</title>
+      <link>http://localhost:1313/posts/new-article-259/</link>
+      <pubDate>Mon, 13 Apr 2026 13:47:27 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-259/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Qwen Code v0.13 发布：AI 这波更新有点猛了！</title>
+      <link>http://localhost:1313/posts/new-article-258/</link>
+      <pubDate>Mon, 13 Apr 2026 11:36:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-258/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VS Code 王座动摇？Zed IDE 背靠亚马逊正在悄悄&#34;偷家&#34;</title>
+      <link>http://localhost:1313/posts/new-article-257/</link>
+      <pubDate>Mon, 13 Apr 2026 11:35:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-257/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>IDEA 2026.1 良心发现：AI 建议免费无限用了！</title>
+      <link>http://localhost:1313/posts/new-article-256/</link>
+      <pubDate>Mon, 13 Apr 2026 11:34:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-256/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VS Code 1.113 发布：这次真的有点强！</title>
+      <link>http://localhost:1313/posts/new-article-255/</link>
+      <pubDate>Mon, 13 Apr 2026 11:33:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-255/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>IDEA 2026.1官宣AI新特性：体验从未如此丝滑！</title>
+      <link>http://localhost:1313/posts/new-article-254/</link>
+      <pubDate>Mon, 13 Apr 2026 11:32:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-254/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VSCode 官宣：全新默认主题</title>
+      <link>http://localhost:1313/posts/new-article-253/</link>
+      <pubDate>Mon, 13 Apr 2026 11:31:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-253/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>GoLand 2026.1 正式发布！人已麻！</title>
+      <link>http://localhost:1313/posts/new-article-252/</link>
+      <pubDate>Mon, 13 Apr 2026 11:30:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-252/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>IDEA 2026.1 正式发布：AI 编程进入开放平台时代！</title>
+      <link>http://localhost:1313/posts/new-article-251/</link>
+      <pubDate>Mon, 13 Apr 2026 11:29:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-251/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Qwen Code &#43; Zed = 超高速编辑器 &#43; 智能 AI 助手！</title>
+      <link>http://localhost:1313/posts/new-article-250/</link>
+      <pubDate>Mon, 13 Apr 2026 11:28:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-250/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VS Code 这个骚操作，玩的真的 6！</title>
+      <link>http://localhost:1313/posts/new-article-249/</link>
+      <pubDate>Mon, 13 Apr 2026 11:27:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-249/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>JetBrains AI 实验插件发布：Recap 和 Insights 主动式 AI 体验</title>
+      <link>http://localhost:1313/posts/new-article-248/</link>
+      <pubDate>Mon, 13 Apr 2026 11:26:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-248/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>苹果也玩性价比了？MacBook Neo 只要 $599！</title>
+      <link>http://localhost:1313/posts/new-article-247/</link>
+      <pubDate>Mon, 13 Apr 2026 11:25:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-247/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VS Code 1.112 发布：Agent 体验彻底升级！</title>
+      <link>http://localhost:1313/posts/new-article-246/</link>
+      <pubDate>Mon, 13 Apr 2026 11:23:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-246/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Qwen Code 0.12.0 发布：新特性太感人了！</title>
+      <link>http://localhost:1313/posts/new-article-245/</link>
+      <pubDate>Mon, 13 Apr 2026 11:22:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-245/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>微软官宣 PostgreSQL 扩展登陆 VS Code！数据库管理 &#43; 代码开发，一个窗口全搞定</title>
+      <link>http://localhost:1313/posts/new-article-244/</link>
+      <pubDate>Mon, 13 Apr 2026 11:21:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-244/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VS Code 又整新活！相当炸裂！</title>
+      <link>http://localhost:1313/posts/new-article-243/</link>
+      <pubDate>Mon, 13 Apr 2026 11:20:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-243/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>JetBrains官宣：这个知名软件又倒下了！</title>
+      <link>http://localhost:1313/posts/new-article-242/</link>
+      <pubDate>Mon, 13 Apr 2026 11:19:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-242/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VSCode AI 新终端官宣了！</title>
+      <link>http://localhost:1313/posts/new-article-241/</link>
+      <pubDate>Mon, 13 Apr 2026 11:18:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-241/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VS Code 终端新特性：终于支持图形渲染了！</title>
+      <link>http://localhost:1313/posts/new-article-240/</link>
+      <pubDate>Mon, 13 Apr 2026 11:17:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-240/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Qwen Code v0.9.0 重磅发布：支持 IDEA 级别编码能力！</title>
+      <link>http://localhost:1313/posts/new-article-239/</link>
+      <pubDate>Mon, 13 Apr 2026 11:16:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-239/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>技术总监悄悄秀了一把 VS Code 神技，被我狠狠学到了！</title>
+      <link>http://localhost:1313/posts/new-article-238/</link>
+      <pubDate>Mon, 13 Apr 2026 11:15:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-238/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>JetBrains Junie CLI ：全能终端智能体</title>
+      <link>http://localhost:1313/posts/new-article-237/</link>
+      <pubDate>Mon, 13 Apr 2026 11:14:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-237/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>一款.posting.yaml接口测试工具</title>
+      <link>http://localhost:1313/posts/new-article-236/</link>
+      <pubDate>Mon, 13 Apr 2026 11:13:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-236/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VS Code 又发布了一个 Agent 新玩具！</title>
+      <link>http://localhost:1313/posts/new-article-235/</link>
+      <pubDate>Mon, 13 Apr 2026 11:12:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-235/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Claude Code /loop：AI 定时任务新王当立！</title>
+      <link>http://localhost:1313/posts/new-article-234/</link>
+      <pubDate>Mon, 13 Apr 2026 11:11:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-234/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>IDEA 2026.1 EAP 4 发布：新特性太丝滑了！</title>
+      <link>http://localhost:1313/posts/new-article-233/</link>
+      <pubDate>Mon, 13 Apr 2026 11:10:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-233/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VS Code Browser Agent：AI 全自动写代码、测试、调试一条龙</title>
+      <link>http://localhost:1313/posts/new-article-232/</link>
+      <pubDate>Mon, 13 Apr 2026 11:09:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-232/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Zed IDE 全新高效技巧：键盘流玩家的最爱</title>
+      <link>http://localhost:1313/posts/new-article-231/</link>
+      <pubDate>Mon, 13 Apr 2026 11:08:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-231/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>JetBrains IDE 与 Cursor 集成：AI编程生态的开放未来</title>
+      <link>http://localhost:1313/posts/new-article-230/</link>
+      <pubDate>Mon, 13 Apr 2026 11:06:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-230/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VS Code 进阶指南：高频快捷键与高效工作流</title>
+      <link>http://localhost:1313/posts/new-article-229/</link>
+      <pubDate>Mon, 13 Apr 2026 11:05:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-229/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>GitHub Copilot 长距离 NES ：AI 助手终于治好了&#34;近视眼&#34;</title>
+      <link>http://localhost:1313/posts/new-article-227/</link>
+      <pubDate>Mon, 13 Apr 2026 10:58:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-227/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Zed IDE 又扔出了一个新玩具，确实比 VS Code 清新优雅！</title>
+      <link>http://localhost:1313/posts/new-article-228/</link>
+      <pubDate>Mon, 13 Apr 2026 10:57:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-228/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>尤雨溪官宣：前端新工具来了，比Prettier快45倍！</title>
+      <link>http://localhost:1313/posts/new-article-226/</link>
+      <pubDate>Mon, 13 Apr 2026 10:55:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-226/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Dropstone IDE 体验：无限上下文的 AI 编程神器</title>
+      <link>http://localhost:1313/posts/new-article-225/</link>
+      <pubDate>Mon, 13 Apr 2026 10:50:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-225/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Zed 推出分栏 Diff ：比 VSCode 更快、更智能的Git体验！</title>
+      <link>http://localhost:1313/posts/new-article-224/</link>
+      <pubDate>Mon, 13 Apr 2026 10:45:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-224/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cursor官宣全新 Cloud Agent：这个有点猛了！</title>
+      <link>http://localhost:1313/posts/new-article-223/</link>
+      <pubDate>Mon, 13 Apr 2026 10:40:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-223/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Claude Code Security 震撼发布：AI 安全审查新时代来临</title>
+      <link>http://localhost:1313/posts/new-article-222/</link>
+      <pubDate>Mon, 13 Apr 2026 10:35:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-222/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Jetbrains 联手 VS Code ：这个新插件太香了！</title>
+      <link>http://localhost:1313/posts/new-article-221/</link>
+      <pubDate>Mon, 13 Apr 2026 10:30:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/new-article-221/</guid>
+      <description></description>
+    </item>
     <item>
       <title>VS Code 用户第一次打开 Zed：瞳孔地震了 3 秒</title>
       <link>http://localhost:1313/posts/new-article-167/</link>
@@ -766,11 +1241,6 @@
       <description></description>
     </item>
     <item>
-=======
-    <lastBuildDate>Thu, 09 Apr 2026 01:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
-    <item>
->>>>>>> fb009530141f59309e8be9d234a7a7d3add09178
       <title>狂飙 70k star，取代 postman，这款轻量级 API 神器，太香了</title>
       <link>http://localhost:1313/posts/new-article-59/</link>
       <pubDate>Thu, 09 Apr 2026 01:00:00 +0000</pubDate>
