@@ -3,31 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <title>博客列表</title>
+  {{ partial "theme.html" . }}
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
-    body{background:#0a0a0a;color:#fff;font-family:system-ui}
+    body{background:var(--bg-primary);color:var(--text-primary);font-family:system-ui}
     .container{max-width:1100px;margin:0 auto;padding:40px 20px}
     .header{display:flex;justify-content:space-between;align-items:center;margin-bottom:40px}
     .logo{font-size:18px;font-weight:bold}
-    .nav-menu{display:flex;gap:30px}
-    .nav-menu a{color:#fff;text-decoration:none;font-size:14px}
+    .nav-menu{display:flex;gap:30px;align-items:center}
+    .nav-menu a{color:var(--text-primary);text-decoration:none;font-size:14px}
+    .theme-toggle{background:var(--bg-secondary);border:1px solid var(--border);color:var(--text-primary);padding:6px 12px;border-radius:4px;cursor:pointer;font-size:14px;transition:.3s}
+    .theme-toggle:hover{background:var(--bg-tertiary)}
     .intro{text-align:center;margin-bottom:60px}
-    .intro h1{font-size:24px;margin-bottom:16px;color:#00ccff}
-    .intro p{font-size:16px;line-height:1.6;max-width:800px;margin:0 auto;color:#aaa}
-    .sync-status{margin-bottom:40px;font-size:14px;color:#888}
+    .intro h1{font-size:24px;margin-bottom:16px;color:var(--accent)}
+    .intro p{font-size:16px;line-height:1.6;max-width:800px;margin:0 auto;color:var(--text-secondary)}
+    .sync-status{margin-bottom:40px;font-size:14px;color:var(--text-muted)}
     .view-controls{display:flex;justify-content:flex-end;margin-bottom:30px}
-    .view-btn{background:#141414;color:#fff;border:1px solid #333;padding:8px 16px;margin-left:12px;border-radius:4px;cursor:pointer;transition:.3s;display:flex;align-items:center;gap:6px}
-    .view-btn:hover{background:#222}
-    .view-btn.active{background:#00ccff;color:#0a0a0a}
+    .view-btn{background:var(--bg-secondary);color:var(--text-primary);border:1px solid var(--border);padding:8px 16px;margin-left:12px;border-radius:4px;cursor:pointer;transition:.3s;display:flex;align-items:center;gap:6px}
+    .view-btn:hover{background:var(--bg-tertiary)}
+    .view-btn.active{background:var(--accent);color:var(--bg-primary)}
     .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-    .card{background:#141414;border-radius:10px;overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+    .card{background:var(--bg-secondary);border-radius:10px;overflow:hidden;transition:.3s;display:flex;flex-direction:column}
     .card:hover{transform:translateY(-4px)}
     .card img{width:100%;height:180px;object-fit:cover}
     .card-body{padding:16px;flex:1;display:flex;flex-direction:column;justify-content:space-between}
-    .card-title{font-size:16px;color:#fff;margin-bottom:8px;flex:1;position:relative;display:inline-block}
-    .copy-btn{background:#00ccff;color:#0a0a0a;border:none;padding:2px 6px;border-radius:4px;font-size:12px;cursor:pointer;opacity:0;transition:.3s;display:inline-block;vertical-align:middle;margin-left:8px}
+    .card-title{font-size:16px;color:var(--text-primary);margin-bottom:8px;flex:1;position:relative;display:inline-block}
+    .copy-btn{background:var(--accent);color:var(--bg-primary);border:none;padding:2px 6px;border-radius:4px;font-size:12px;cursor:pointer;opacity:0;transition:.3s;display:inline-block;vertical-align:middle;margin-left:8px}
     .card-title:hover .copy-btn{opacity:1}
-    .date{font-size:12px;color:#888}
+    .date{font-size:12px;color:var(--text-muted)}
     a{text-decoration:none}
     .card-item{display:block}
     .list{display:flex;flex-direction:column;gap:16px}
@@ -164,6 +167,7 @@
         <a href="/">起源</a>
         <a href="/posts/">文章</a>
         <a href="/about/">建立联结</a>
+        <button class="theme-toggle">☀️</button>
       </div>
     </div>
     

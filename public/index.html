@@ -4,24 +4,231 @@
 	<meta name="generator" content="Hugo 0.159.1"><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
   <meta charset="UTF-8">
   <title>首页</title>
+  
+<style>
+  :root {
+    --bg-primary: #0a0a0a;
+    --bg-secondary: #141414;
+    --bg-tertiary: #222;
+    --text-primary: #fff;
+    --text-secondary: #aaa;
+    --text-muted: #888;
+    --accent: #00ccff;
+    --border: #333;
+  }
+
+  [data-theme="light"] {
+    --bg-primary: #f5f5f5;
+    --bg-secondary: #ffffff;
+    --bg-tertiary: #e0e0e0;
+    --text-primary: #1a1a1a;
+    --text-secondary: #555;
+    --text-muted: #777;
+    --accent: #0088cc;
+    --border: #ccc;
+  }
+</style>
+
+
+<script>
+  function initTheme() {
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    document.documentElement.setAttribute('data-theme', savedTheme === 'light' ? 'light' : '');
+    updateThemeIcon();
+  }
+
+  function toggleTheme() {
+    const current = document.documentElement.getAttribute('data-theme');
+    const newTheme = current === 'light' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', newTheme === 'light' ? 'light' : '');
+    localStorage.setItem('theme', newTheme);
+    updateThemeIcon();
+  }
+
+  function updateThemeIcon() {
+    const btn = document.querySelector('.theme-toggle');
+    if (btn) {
+      const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+      btn.textContent = isLight ? '🌙' : '☀️';
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', function() {
+    initTheme();
+    const themeBtn = document.querySelector('.theme-toggle');
+    if (themeBtn) {
+      themeBtn.addEventListener('click', toggleTheme);
+    }
+  });
+</script>
+
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
-    body{background:#0a0a0a;color:#fff;font-family:system-ui}
+    body{background:var(--bg-primary);color:var(--text-primary);font-family:system-ui}
     .container{max-width:1100px;margin:0 auto;padding:40px 20px}
     .header{display:flex;justify-content:space-between;align-items:center;margin-bottom:80px}
     .logo{font-size:18px;font-weight:bold}
-    .nav-menu{display:flex;gap:30px}
-    .nav-menu a{color:#fff;text-decoration:none;font-size:14px}
-    .hero{text-align:center;margin-bottom:80px}
-    .since{font-size:14px;color:#888;margin-bottom:30px}
-    .hero h1{font-size:32px;margin-bottom:16px;color:#00ccff}
-    .hero h2{font-size:20px;margin-bottom:30px;color:#aaa}
-    .hero p{font-size:16px;line-height:1.6;max-width:600px;margin:0 auto;color:#ccc}
+    .nav-menu{display:flex;gap:30px;align-items:center}
+    .nav-menu a{color:var(--text-primary);text-decoration:none;font-size:14px}
+    .theme-toggle{background:var(--bg-secondary);border:1px solid var(--border);color:var(--text-primary);padding:6px 12px;border-radius:4px;cursor:pointer;font-size:14px;transition:.3s}
+    .theme-toggle:hover{background:var(--bg-tertiary)}
+    .hero{text-align:center;margin-bottom:80px;position:relative;min-height:300px;display:flex;flex-direction:column;justify-content:center;align-items:center}
+    .since{font-size:14px;color:var(--text-muted);margin-bottom:30px;position:relative;z-index:1}
+    .hero h1{font-size:32px;margin-bottom:16px;color:var(--accent);position:relative;z-index:1}
+    .hero h2{font-size:20px;margin-bottom:30px;color:var(--text-secondary);position:relative;z-index:1}
+    .hero p{font-size:16px;line-height:1.6;max-width:600px;margin:0 auto;color:var(--text-secondary);position:relative;z-index:1}
+    .particle-canvas{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0}
     .stats{display:flex;justify-content:space-around;max-width:800px;margin:0 auto}
     .stat-item{text-align:center}
-    .stat-number{font-size:24px;font-weight:bold;margin-bottom:8px;color:#00ccff}
-    .stat-label{font-size:14px;color:#888}
+    .stat-number{font-size:24px;font-weight:bold;margin-bottom:8px;color:var(--accent)}
+    .stat-label{font-size:14px;color:var(--text-muted)}
   </style>
+  <script>
+    class ParticleAnimation {
+      constructor(container) {
+        this.container = container;
+        this.canvas = document.createElement('canvas');
+        this.canvas.className = 'particle-canvas';
+        this.container.appendChild(this.canvas);
+        this.ctx = this.canvas.getContext('2d');
+        this.particles = [];
+        this.resize();
+        this.initParticles();
+        window.addEventListener('resize', () => this.resize());
+        this.animate();
+      }
+
+      resize() {
+        const rect = this.container.getBoundingClientRect();
+        this.canvas.width = rect.width;
+        this.canvas.height = rect.height;
+      }
+
+      initParticles() {
+        const particleCount = Math.floor((this.canvas.width * this.canvas.height) / 10000);
+        this.particles = [];
+        const cols = Math.ceil(Math.sqrt(particleCount));
+        const rows = Math.ceil(particleCount / cols);
+        const cellWidth = this.canvas.width / cols;
+        const cellHeight = this.canvas.height / rows;
+        
+        let idx = 0;
+        for (let row = 0; row < rows && idx < particleCount; row++) {
+          for (let col = 0; col < cols && idx < particleCount; col++) {
+            const x = col * cellWidth + cellWidth / 2 + (Math.random() - 0.5) * cellWidth * 0.6;
+            const y = row * cellHeight + cellHeight / 2 + (Math.random() - 0.5) * cellHeight * 0.6;
+            this.particles.push(this.createParticle(x, y));
+            idx++;
+          }
+        }
+      }
+
+      createParticle(x, y) {
+        return {
+          x: x,
+          y: y,
+          vx: (Math.random() - 0.5) * 2,
+          vy: (Math.random() - 0.5) * 2,
+          size: Math.random() * 5 + 4,
+          opacity: Math.random() * 0.5 + 0.4,
+          color: ['#00ccff', '#ffffff'][Math.floor(Math.random() * 2)]
+        };
+      }
+
+      drawTaiji(ctx, x, y, size, color, opacity) {
+        ctx.save();
+        ctx.globalAlpha = opacity;
+        ctx.translate(x, y);
+        ctx.scale(size / 10, size / 10);
+        
+        ctx.beginPath();
+        ctx.arc(0, 0, 10, 0, Math.PI * 2);
+        ctx.fillStyle = color === '#ffffff' ? '#ffffff' : '#00ccff';
+        ctx.fill();
+        
+        ctx.beginPath();
+        ctx.arc(0, 0, 10, Math.PI, 0);
+        ctx.fillStyle = color === '#ffffff' ? '#00ccff' : '#ffffff';
+        ctx.fill();
+        
+        ctx.beginPath();
+        ctx.arc(0, -5, 5, 0, Math.PI * 2);
+        ctx.fillStyle = color === '#ffffff' ? '#ffffff' : '#00ccff';
+        ctx.fill();
+        
+        ctx.beginPath();
+        ctx.arc(0, 5, 5, 0, Math.PI * 2);
+        ctx.fillStyle = color === '#ffffff' ? '#00ccff' : '#ffffff';
+        ctx.fill();
+        
+        ctx.beginPath();
+        ctx.arc(0, -5, 1.5, 0, Math.PI * 2);
+        ctx.fillStyle = color === '#ffffff' ? '#00ccff' : '#ffffff';
+        ctx.fill();
+        
+        ctx.beginPath();
+        ctx.arc(0, 5, 1.5, 0, Math.PI * 2);
+        ctx.fillStyle = color === '#ffffff' ? '#ffffff' : '#00ccff';
+        ctx.fill();
+        
+        ctx.restore();
+      }
+
+      animate() {
+        this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
+
+        this.particles.forEach((p, i) => {
+          p.x += p.vx;
+          p.y += p.vy;
+
+          const margin = 50;
+          const outOfBounds = p.x < -margin || p.x > this.canvas.width + margin ||
+                              p.y < -margin || p.y > this.canvas.height + margin;
+
+          if (outOfBounds) {
+            p.x = Math.random() * this.canvas.width;
+            p.y = Math.random() * this.canvas.height;
+            p.opacity = 0;
+            p.vx = (Math.random() - 0.5) * 2;
+            p.vy = (Math.random() - 0.5) * 2;
+          }
+
+          if (p.opacity < 0.7) {
+            p.opacity += 0.02;
+          }
+
+          this.particles.forEach((p2, j) => {
+            if (i !== j) {
+              const dx = p.x - p2.x;
+              const dy = p.y - p2.y;
+              const dist = Math.sqrt(dx * dx + dy * dy);
+              if (dist < 200) {
+                this.ctx.beginPath();
+                this.ctx.strokeStyle = p.color;
+                this.ctx.globalAlpha = (200 - dist) / 200 * p.opacity * 0.15;
+                this.ctx.lineWidth = 0.5;
+                this.ctx.moveTo(p.x, p.y);
+                this.ctx.lineTo(p2.x, p2.y);
+                this.ctx.stroke();
+              }
+            }
+          });
+
+          this.drawTaiji(this.ctx, p.x, p.y, p.size, p.color, p.opacity);
+        });
+
+        this.ctx.globalAlpha = 1;
+        requestAnimationFrame(() => this.animate());
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const heroEl = document.querySelector('.hero');
+      if (heroEl) {
+        new ParticleAnimation(heroEl);
+      }
+    });
+  </script>
 </head>
 <body>
   <div class="container">
@@ -31,6 +238,7 @@
         <a href="/">起源</a>
         <a href="/posts/">文章</a>
         <a href="/about/">建立联结</a>
+        <button class="theme-toggle">☀️</button>
       </div>
     </div>
     
@@ -49,7 +257,7 @@
           
           
           
-          <div class="stat-number">48</div>
+          <div class="stat-number">54</div>
         
         <div class="stat-label">天陪伴见证</div>
       </div>
