@@ -1,0 +1,8 @@
+# Hugo build output
+public/
+
+# EdgeOne
+.edgeone/
+
+# Environment
+.env
